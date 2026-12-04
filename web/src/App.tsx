@@ -175,7 +175,7 @@ export default function App() {
         </div>
         <div className="hero-meta hm-tr">Portfolio — 2026</div>
         <div className="hero-meta hm-bl">Code · Art · Play</div>
-        <div className="hero-meta hm-right">Based in Shenzhen</div>
+        <div className="hero-meta hm-right">Based in Hollywood, Florida</div>
       </motion.div>
 
       {/* 全屏胶片噪点蒙层（multiply 混合） */}
@@ -187,6 +187,13 @@ export default function App() {
         <Resume lang={lang} />
         <Works lang={lang} innerRef={worksRef} />
       </main>
+
+      <footer className="site-credit">
+        Original 3D portfolio code by{' '}
+        <a href="https://about.senbuzy.com" target="_blank" rel="noreferrer">
+          Sen Zheng
+        </a>
+      </footer>
     </>
   )
 }
