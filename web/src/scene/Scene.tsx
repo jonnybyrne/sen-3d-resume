@@ -521,8 +521,8 @@ function Post2({
     dof: true,
     startBokeh: 7.4,
     startRange: 2.0,
-    focusBokeh: 11.0,
-    focusRange: 0.15,
+    focusBokeh: 4.5,
+    focusRange: 0.5,
     startBlendFrame: 48,
     endBlendFrame: RESUME_FRAMES - 50, // 末节点附近回到"起始帧"景深档（原 250−50=200）
   }

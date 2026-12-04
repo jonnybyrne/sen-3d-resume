@@ -66,15 +66,6 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
             ],
           },
           {
-            heading: 'Research & Publications',
-            items: [
-              '3 peer-reviewed papers: International Journal of Sports Physiology and Performance (2024), Cureus (2023)',
-              '4 published abstracts; 15+ poster and oral presentations (AAP, AOCPMR, OMED)',
-              '8 medical policy resolutions adopted by SOMA and the AOA',
-              'Current: systematic reviews on postpartum return to running and backyard ultrarunning; an IMNM case report',
-            ],
-          },
-          {
             heading: 'Leadership',
             items: [
               'President, SOMA chapter — Golden Tibia Award, best young chapter of the year (2023)',
@@ -96,36 +87,25 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
       },
       {
         period: '2021 – Now',
-        place: 'U.S. National Parks',
-        role: '31 of 63 visited',
+        place: 'Research & Publications',
+        role: 'Papers · Abstracts · Policy',
         points: [
-          'Collects the official brochure from every park he visits',
-          'The visits became Parks World, a true-scale 3D atlas on his site',
+          '3 peer-reviewed papers: International Journal of Sports Physiology and Performance (2024), Cureus (2023)',
+          'First author on the training behind the 24-hour ultrarunning world record, and on how accurately fitness watches count wheelchair pushes',
+          '4 published abstracts; 15+ poster and oral presentations (AAP, AOCPMR, OMED)',
+          '8 medical policy resolutions adopted by SOMA and the AOA',
+          'In progress: systematic reviews on postpartum return to running and backyard ultrarunning; an IMNM case report',
         ],
       },
       {
-        period: '2016 – Now',
-        place: 'Photographer & Author',
-        role: 'Five continents · Travel · Wildlife · Events',
+        period: '2020 – 2025',
+        place: 'The Road to PM&R',
+        role: 'Clinics · Volunteering · Patients',
         points: [
-          '500+ photographs licensed to buyers worldwide',
-          'Featured by the Bolivia and Peru tourism boards',
-          'Photography published on 30+ sites; shot on a Sony a7R II',
-        ],
-        groups: [
-          {
-            heading: 'Frozen Pint',
-            sub: 'Published author',
-            items: [
-              'Ninja Creami cookbook: 100+ recipes, all under 500 calories',
-              'Paperback on Amazon, 2nd edition (2026)',
-            ],
-          },
-          {
-            heading: 'Jonny Byrne',
-            sub: '@jonnybyrne',
-            links: SOCIAL_LINKS,
-          },
+          'Physical therapy aide: Performance Therapy Center and Body Logic Clinic',
+          'Therapy volunteer, Stay In Step Brain & Spinal Cord Injury Recovery Center',
+          'Adaptive sports volunteer, Wounded Warriors',
+          'Medical volunteer, Special Olympics Florida',
         ],
       },
       {
@@ -134,9 +114,61 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
         role: 'PM&R Resident Physician, PGY-2',
         points: [
           'Focus: neurorehabilitation, spinal cord injury, gait and recovery',
-          'Physical therapy aide before med school: Performance Therapy Center and Body Logic Clinic',
-          'Therapy volunteer, Stay In Step Brain & Spinal Cord Injury Recovery Center',
-          'Adaptive sports volunteer, Wounded Warriors; medical volunteer, Special Olympics Florida',
+          'Member: AAPM&R, Association of Academic Physiatrists, AOCPMR, FSPMR',
+        ],
+      },
+      {
+        period: '2026 – Now',
+        place: 'The PM&R Files',
+        role: 'Creator',
+        points: [
+          '53 data-driven visual essays on rehabilitation medicine',
+          'Rehab, explained by the numbers — read them at thepmrfiles.org',
+        ],
+      },
+      {
+        period: '2016 – Now',
+        place: 'Freelance Photographer',
+        role: 'Travel · Wildlife · Events',
+        points: [
+          '500+ photographs licensed to buyers worldwide',
+          'Featured by the Bolivia and Peru tourism boards',
+          'Photography published on 30+ sites; shot on a Sony a7R II',
+        ],
+        groups: [
+          {
+            heading: 'Jonny Byrne',
+            sub: '@jonnybyrne',
+            links: SOCIAL_LINKS,
+          },
+        ],
+      },
+      {
+        period: '2026',
+        place: 'Frozen Pint',
+        role: 'Published author',
+        points: [
+          'Ninja Creami cookbook: 100+ recipes, all under 500 calories',
+          'Paperback on Amazon, 2nd edition (2026)',
+        ],
+      },
+      {
+        period: '2021 – Now',
+        place: 'U.S. National Parks',
+        role: '31 of 63 visited',
+        points: [
+          'Collects the official brochure from every park he visits',
+          'The visits became Parks World, a true-scale 3D atlas on his site',
+        ],
+      },
+      {
+        period: '2013 – Now',
+        place: 'Five Continents',
+        role: 'North America · South America · Europe · Asia · Oceania',
+        points: [
+          'Backpacked South America end to end',
+          'Three months living out of a Jeep on the U.S. West Coast',
+          'Half a year in Sydney; six years in New York City',
         ],
       },
       {
@@ -156,9 +188,8 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
         role: 'Toronto · Los Angeles · New York · Tampa',
         points: [
           'Born in Toronto, raised in Los Angeles',
-          'Six years in New York City, half a year in Sydney',
-          'Three months living out of a Jeep on the U.S. West Coast; backpacked South America end to end',
-          'Couples-matched to South Florida with his wife Sarah, an EM resident',
+          'Medical school in Tampa; residency in South Florida',
+          'Couples-matched with his wife Sarah, an EM resident',
         ],
       },
     ],
@@ -189,15 +220,6 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
             ],
           },
           {
-            heading: 'Research & Publications',
-            items: [
-              '3 peer-reviewed papers: International Journal of Sports Physiology and Performance (2024), Cureus (2023)',
-              '4 published abstracts; 15+ poster and oral presentations (AAP, AOCPMR, OMED)',
-              '8 medical policy resolutions adopted by SOMA and the AOA',
-              'Current: systematic reviews on postpartum return to running and backyard ultrarunning; an IMNM case report',
-            ],
-          },
-          {
             heading: 'Leadership',
             items: [
               'President, SOMA chapter — Golden Tibia Award, best young chapter of the year (2023)',
@@ -219,36 +241,25 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
       },
       {
         period: '2021 – Now',
-        place: 'U.S. National Parks',
-        role: '31 of 63 visited',
+        place: 'Research & Publications',
+        role: 'Papers · Abstracts · Policy',
         points: [
-          'Collects the official brochure from every park he visits',
-          'The visits became Parks World, a true-scale 3D atlas on his site',
+          '3 peer-reviewed papers: International Journal of Sports Physiology and Performance (2024), Cureus (2023)',
+          'First author on the training behind the 24-hour ultrarunning world record, and on how accurately fitness watches count wheelchair pushes',
+          '4 published abstracts; 15+ poster and oral presentations (AAP, AOCPMR, OMED)',
+          '8 medical policy resolutions adopted by SOMA and the AOA',
+          'In progress: systematic reviews on postpartum return to running and backyard ultrarunning; an IMNM case report',
         ],
       },
       {
-        period: '2016 – Now',
-        place: 'Photographer & Author',
-        role: 'Five continents · Travel · Wildlife · Events',
+        period: '2020 – 2025',
+        place: 'The Road to PM&R',
+        role: 'Clinics · Volunteering · Patients',
         points: [
-          '500+ photographs licensed to buyers worldwide',
-          'Featured by the Bolivia and Peru tourism boards',
-          'Photography published on 30+ sites; shot on a Sony a7R II',
-        ],
-        groups: [
-          {
-            heading: 'Frozen Pint',
-            sub: 'Published author',
-            items: [
-              'Ninja Creami cookbook: 100+ recipes, all under 500 calories',
-              'Paperback on Amazon, 2nd edition (2026)',
-            ],
-          },
-          {
-            heading: 'Jonny Byrne',
-            sub: '@jonnybyrne',
-            links: SOCIAL_LINKS,
-          },
+          'Physical therapy aide: Performance Therapy Center and Body Logic Clinic',
+          'Therapy volunteer, Stay In Step Brain & Spinal Cord Injury Recovery Center',
+          'Adaptive sports volunteer, Wounded Warriors',
+          'Medical volunteer, Special Olympics Florida',
         ],
       },
       {
@@ -257,9 +268,61 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
         role: 'PM&R Resident Physician, PGY-2',
         points: [
           'Focus: neurorehabilitation, spinal cord injury, gait and recovery',
-          'Physical therapy aide before med school: Performance Therapy Center and Body Logic Clinic',
-          'Therapy volunteer, Stay In Step Brain & Spinal Cord Injury Recovery Center',
-          'Adaptive sports volunteer, Wounded Warriors; medical volunteer, Special Olympics Florida',
+          'Member: AAPM&R, Association of Academic Physiatrists, AOCPMR, FSPMR',
+        ],
+      },
+      {
+        period: '2026 – Now',
+        place: 'The PM&R Files',
+        role: 'Creator',
+        points: [
+          '53 data-driven visual essays on rehabilitation medicine',
+          'Rehab, explained by the numbers — read them at thepmrfiles.org',
+        ],
+      },
+      {
+        period: '2016 – Now',
+        place: 'Freelance Photographer',
+        role: 'Travel · Wildlife · Events',
+        points: [
+          '500+ photographs licensed to buyers worldwide',
+          'Featured by the Bolivia and Peru tourism boards',
+          'Photography published on 30+ sites; shot on a Sony a7R II',
+        ],
+        groups: [
+          {
+            heading: 'Jonny Byrne',
+            sub: '@jonnybyrne',
+            links: SOCIAL_LINKS,
+          },
+        ],
+      },
+      {
+        period: '2026',
+        place: 'Frozen Pint',
+        role: 'Published author',
+        points: [
+          'Ninja Creami cookbook: 100+ recipes, all under 500 calories',
+          'Paperback on Amazon, 2nd edition (2026)',
+        ],
+      },
+      {
+        period: '2021 – Now',
+        place: 'U.S. National Parks',
+        role: '31 of 63 visited',
+        points: [
+          'Collects the official brochure from every park he visits',
+          'The visits became Parks World, a true-scale 3D atlas on his site',
+        ],
+      },
+      {
+        period: '2013 – Now',
+        place: 'Five Continents',
+        role: 'North America · South America · Europe · Asia · Oceania',
+        points: [
+          'Backpacked South America end to end',
+          'Three months living out of a Jeep on the U.S. West Coast',
+          'Half a year in Sydney; six years in New York City',
         ],
       },
       {
@@ -279,9 +342,8 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
         role: 'Toronto · Los Angeles · New York · Tampa',
         points: [
           'Born in Toronto, raised in Los Angeles',
-          'Six years in New York City, half a year in Sydney',
-          'Three months living out of a Jeep on the U.S. West Coast; backpacked South America end to end',
-          'Couples-matched to South Florida with his wife Sarah, an EM resident',
+          'Medical school in Tampa; residency in South Florida',
+          'Couples-matched with his wife Sarah, an EM resident',
         ],
       },
     ],
