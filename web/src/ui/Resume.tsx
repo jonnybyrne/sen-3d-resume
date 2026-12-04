@@ -44,19 +44,54 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
     title: 'Résumé',
     entries: [
       {
+        period: 'Toronto → Hollywood, FL',
+        place: "Where I've Lived",
+        role: 'Born in Toronto · Now in South Florida',
+        points: [
+          'Born in Toronto, Canada',
+          'Moved to Los Angeles — grew up in Newbury Park, California',
+          'New York City for six years — NYU, then work',
+          'Tampa for medical school',
+          'Now in South Florida — Hollywood, in the Miami area',
+          'Couples-matched for residency with his wife Sarah, an EM resident',
+        ],
+      },
+      {
+        period: '2013 – Now',
+        place: 'Travel',
+        role: 'Five continents · 31 of 63 U.S. national parks',
+        points: [
+          'Three months living out of a Jeep on the U.S. West Coast',
+          'Backpacked South America end to end',
+          'Half a year living in Sydney, Australia; New Zealand on the road',
+          'Collects the official brochure from every national park visited — 31 of 63 so far',
+          'The parks became Parks World, a true-scale 3D atlas on jonnybyrne.com',
+        ],
+      },
+      {
+        period: '2016 – Now',
+        place: 'Photography',
+        role: 'Freelance photographer',
+        points: [
+          'Events photographer in New York City',
+          "Cover photographer for NYU Stern's Social Impact Magazine",
+          'Team photographer on commercial shoots abroad — parasailing and sandboarding in Huacachina, Peru',
+          'Featured by the Bolivia and Peru tourism boards',
+          '500+ photographs sold and licensed to buyers worldwide',
+        ],
+        groups: [
+          {
+            heading: 'Jonny Byrne',
+            sub: '@jonnybyrne',
+            links: SOCIAL_LINKS,
+          },
+        ],
+      },
+      {
         period: '2014 – 2025',
         place: 'Education',
         role: 'NYU Stern → Nova Southeastern KPCOM',
         groups: [
-          {
-            heading: 'Nova Southeastern — KPCOM',
-            sub: 'D.O., May 2025',
-            items: [
-              'Schreier Family Changing Lives Scholarship',
-              'AOA Presidential Leadership Award nominee, 2023',
-              'Omega Beta Iota, national political honors society',
-            ],
-          },
           {
             heading: 'NYU Stern School of Business',
             sub: 'B.S., May 2018',
@@ -66,81 +101,107 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
             ],
           },
           {
-            heading: 'Leadership',
+            heading: 'Nova Southeastern — KPCOM',
+            sub: 'D.O., May 2025',
             items: [
-              'President, SOMA chapter — Golden Tibia Award, best young chapter of the year (2023)',
-              'Social Media Chair, AOCPMR (national)',
-              'Co-founder, NSU PM&R Interest Group',
-              'Legislative Liaison, Council of Student Government Presidents',
+              'Schreier Family Changing Lives Scholarship',
+              'AOA Presidential Leadership Award nominee, 2023',
+            ],
+          },
+        ],
+      },
+      {
+        period: '2017 – 2020',
+        place: 'Data & Consulting',
+        role: 'Healthcare Consulting Analyst',
+        points: [
+          'Healthcare Consulting Analyst, Willis Towers Watson, New York',
+          'Helped manage $30M+ healthcare budgets for Fortune 500 clients',
+          'Python and VBA models that cut modeling time by 75%',
+          'Research assistant, NYU Langone: emergency department data (EMR, Excel, VBA)',
+        ],
+      },
+      {
+        period: '2022 – Now',
+        place: 'Research & Publications',
+        role: 'Papers · Abstracts · Posters',
+        groups: [
+          {
+            heading: 'Peer-Reviewed Papers',
+            items: [
+              'First author — Training Regimen of an Elite Ultramarathon Runner: the lead-up to the 24-hour world record. International Journal of Sports Physiology and Performance, 2024',
+              'First author — How accurately do fitness watches count wheelchair pushes? A systematic review. Cureus, 2023',
+              'Effects of COVID-19 on syringe service programs in the United States: a scoping review. Cureus, 2023',
             ],
           },
           {
-            heading: 'The Data Thread',
+            heading: 'Published Abstracts',
             items: [
-              'Data science degree at NYU Stern',
-              'Research assistant, NYU Langone: emergency department data (EMR, Excel, VBA)',
-              'Healthcare consulting analyst, Willis Towers Watson — Python and VBA models cut modeling time 75%; $30M+ client budgets',
-              'Now in medicine: The PM&R Files, 53 data-driven visual essays on rehab',
+              'Anabolic steroid-induced cardiomyopathy. Journal of Osteopathic Medicine, 2024',
+              'Personalized medicine in systemic lupus erythematosus. Journal of Osteopathic Medicine, 2024',
+              'Severe heat stroke and end-organ damage. Journal of Osteopathic Medicine, 2024',
+              'Research quality of incoming osteopathic medical students. Journal of Osteopathic Medicine, 2023',
+            ],
+          },
+          {
+            heading: 'Posters & Presentations',
+            items: [
+              'Inclusion body myositis: diagnostic challenges and rehab strategies — AAP Annual Meeting, 2024',
+              'Transverse myelitis misdiagnosed as Guillain-Barré: the role of IVIG — AOCPMR Mid-Year, 2024',
+              'Trends in Medicare reimbursement for interventional pain procedures, 2014–2024 — AOCPMR Mid-Year, 2024',
+              'Herpes zoster lumbosacral radiculopathy: early treatment and pain management — ACP Florida, 2024',
+              'Stroke history and social determinants of health across all 67 Florida counties — FOMA, 2023',
+              'Community health needs in Tampa Bay — Global Surgery Student Alliance, 2024',
+              'Fitness-watch wheelchair push counts — 3rd place, SOMA Research Symposium, 2022',
+              'Building a disability-inclusive curriculum — Disability Advocacy & Community in Medicine Conference, 2022',
+              'Improving continuity of care at the NSU Free Clinic — PCOM, 2022',
+              'In progress: systematic reviews on postpartum return to running and backyard ultrarunning; an immune-mediated necrotizing myositis case report',
             ],
           },
         ],
       },
       {
-        period: '2021 – Now',
-        place: 'Research & Publications',
-        role: 'Papers · Abstracts · Policy',
-        points: [
-          '3 peer-reviewed papers: International Journal of Sports Physiology and Performance (2024), Cureus (2023)',
-          'First author on the training behind the 24-hour ultrarunning world record, and on how accurately fitness watches count wheelchair pushes',
-          '4 published abstracts; 15+ poster and oral presentations (AAP, AOCPMR, OMED)',
-          '8 medical policy resolutions adopted by SOMA and the AOA',
-          'In progress: systematic reviews on postpartum return to running and backyard ultrarunning; an IMNM case report',
-        ],
-      },
-      {
-        period: '2020 – 2025',
-        place: 'The Road to PM&R',
-        role: 'Clinics · Volunteering · Patients',
-        points: [
-          'Physical therapy aide: Performance Therapy Center and Body Logic Clinic',
-          'Therapy volunteer, Stay In Step Brain & Spinal Cord Injury Recovery Center',
-          'Adaptive sports volunteer, Wounded Warriors',
-          'Medical volunteer, Special Olympics Florida',
+        period: '2021 – 2025',
+        place: 'Advocacy & Policy',
+        role: 'SOMA · AOA',
+        groups: [
+          {
+            heading: 'Leadership',
+            items: [
+              'President, SOMA chapter at NSU-KPCOM — Golden Tibia Award, best young chapter of the year (2023)',
+              'Omega Beta Iota, national political honors society',
+              'Social Media Chair, AOCPMR (national)',
+            ],
+          },
+          {
+            heading: 'Policy — resolutions adopted by SOMA & the AOA',
+            items: [
+              'Support for long-COVID research',
+              'Parental leave for medical students',
+              'Functional language in technical standards for students with disabilities',
+              'Over-the-counter oral contraceptive access (AOA policy)',
+              'Emergency contraception education in osteopathic training',
+              'Amending the AOA policy on "relapse" language',
+            ],
+          },
         ],
       },
       {
         period: '2025 – Now',
-        place: 'Memorial Healthcare System · Florida',
-        role: 'PM&R Resident Physician, PGY-2',
+        place: 'Physician',
+        role: 'PM&R Resident, PGY-2 · Memorial Healthcare System',
         points: [
-          'Focus: neurorehabilitation, spinal cord injury, gait and recovery',
-          'Member: AAPM&R, Association of Academic Physiatrists, AOCPMR, FSPMR',
+          'Current PM&R resident physician (PGY-2) in South Florida',
+          'Focus: neurorehabilitation, spinal cord injury, gait and recovery, pain medicine, sports medicine',
         ],
       },
       {
         period: '2026 – Now',
-        place: 'The PM&R Files',
-        role: 'Creator',
+        place: 'Founder & Author',
+        role: 'Data-driven visual essays on rehabilitation medicine',
         points: [
-          '53 data-driven visual essays on rehabilitation medicine',
-          'Rehab, explained by the numbers — read them at thepmrfiles.org',
-        ],
-      },
-      {
-        period: '2016 – Now',
-        place: 'Freelance Photographer',
-        role: 'Travel · Wildlife · Events',
-        points: [
-          '500+ photographs licensed to buyers worldwide',
-          'Featured by the Bolivia and Peru tourism boards',
-          'Photography published on 30+ sites; shot on a Sony a7R II',
-        ],
-        groups: [
-          {
-            heading: 'Jonny Byrne',
-            sub: '@jonnybyrne',
-            links: SOCIAL_LINKS,
-          },
+          '53 interactive essays that explain rehab medicine with data and visuals',
+          'Read them at thepmrfiles.org',
         ],
       },
       {
@@ -153,43 +214,15 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
         ],
       },
       {
-        period: '2021 – Now',
-        place: 'U.S. National Parks',
-        role: '31 of 63 visited',
-        points: [
-          'Collects the official brochure from every park he visits',
-          'The visits became Parks World, a true-scale 3D atlas on his site',
-        ],
-      },
-      {
-        period: '2013 – Now',
-        place: 'Five Continents',
-        role: 'North America · South America · Europe · Asia · Oceania',
-        points: [
-          'Backpacked South America end to end',
-          'Three months living out of a Jeep on the U.S. West Coast',
-          'Half a year in Sydney; six years in New York City',
-        ],
-      },
-      {
         period: '2014 – Now',
         place: 'Runner & Ultrarunner',
-        role: 'NCAA cross-country to 54-mile ultras',
+        role: 'Ultramarathoner',
         points: [
-          'Marathon best 3:03, Honolulu · 3 marathons, 14 half marathons',
           '54.17 miles at the Last of the Felascans backyard ultra (2026)',
-          'Clearwater Distance Classic 50K: 2nd in age group, top 10 overall (2023)',
+          'Tied 2nd place, 6-hour race (2026)',
+          '2nd in age group, top 10 overall — Clearwater Distance Classic 50K (2023)',
+          '3 marathons, 14 half marathons',
           'NCAA Division III cross-country, NYU',
-        ],
-      },
-      {
-        period: 'Toronto → Hollywood, FL',
-        place: 'Canadian, Based in Florida',
-        role: 'Toronto · Los Angeles · New York · Tampa',
-        points: [
-          'Born in Toronto, raised in Los Angeles',
-          'Medical school in Tampa; residency in South Florida',
-          'Couples-matched with his wife Sarah, an EM resident',
         ],
       },
     ],
@@ -198,19 +231,54 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
     title: 'Résumé',
     entries: [
       {
+        period: 'Toronto → Hollywood, FL',
+        place: "Where I've Lived",
+        role: 'Born in Toronto · Now in South Florida',
+        points: [
+          'Born in Toronto, Canada',
+          'Moved to Los Angeles — grew up in Newbury Park, California',
+          'New York City for six years — NYU, then work',
+          'Tampa for medical school',
+          'Now in South Florida — Hollywood, in the Miami area',
+          'Couples-matched for residency with his wife Sarah, an EM resident',
+        ],
+      },
+      {
+        period: '2013 – Now',
+        place: 'Travel',
+        role: 'Five continents · 31 of 63 U.S. national parks',
+        points: [
+          'Three months living out of a Jeep on the U.S. West Coast',
+          'Backpacked South America end to end',
+          'Half a year living in Sydney, Australia; New Zealand on the road',
+          'Collects the official brochure from every national park visited — 31 of 63 so far',
+          'The parks became Parks World, a true-scale 3D atlas on jonnybyrne.com',
+        ],
+      },
+      {
+        period: '2016 – Now',
+        place: 'Photography',
+        role: 'Freelance photographer',
+        points: [
+          'Events photographer in New York City',
+          "Cover photographer for NYU Stern's Social Impact Magazine",
+          'Team photographer on commercial shoots abroad — parasailing and sandboarding in Huacachina, Peru',
+          'Featured by the Bolivia and Peru tourism boards',
+          '500+ photographs sold and licensed to buyers worldwide',
+        ],
+        groups: [
+          {
+            heading: 'Jonny Byrne',
+            sub: '@jonnybyrne',
+            links: SOCIAL_LINKS,
+          },
+        ],
+      },
+      {
         period: '2014 – 2025',
         place: 'Education',
         role: 'NYU Stern → Nova Southeastern KPCOM',
         groups: [
-          {
-            heading: 'Nova Southeastern — KPCOM',
-            sub: 'D.O., May 2025',
-            items: [
-              'Schreier Family Changing Lives Scholarship',
-              'AOA Presidential Leadership Award nominee, 2023',
-              'Omega Beta Iota, national political honors society',
-            ],
-          },
           {
             heading: 'NYU Stern School of Business',
             sub: 'B.S., May 2018',
@@ -220,81 +288,107 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
             ],
           },
           {
-            heading: 'Leadership',
+            heading: 'Nova Southeastern — KPCOM',
+            sub: 'D.O., May 2025',
             items: [
-              'President, SOMA chapter — Golden Tibia Award, best young chapter of the year (2023)',
-              'Social Media Chair, AOCPMR (national)',
-              'Co-founder, NSU PM&R Interest Group',
-              'Legislative Liaison, Council of Student Government Presidents',
+              'Schreier Family Changing Lives Scholarship',
+              'AOA Presidential Leadership Award nominee, 2023',
+            ],
+          },
+        ],
+      },
+      {
+        period: '2017 – 2020',
+        place: 'Data & Consulting',
+        role: 'Healthcare Consulting Analyst',
+        points: [
+          'Healthcare Consulting Analyst, Willis Towers Watson, New York',
+          'Helped manage $30M+ healthcare budgets for Fortune 500 clients',
+          'Python and VBA models that cut modeling time by 75%',
+          'Research assistant, NYU Langone: emergency department data (EMR, Excel, VBA)',
+        ],
+      },
+      {
+        period: '2022 – Now',
+        place: 'Research & Publications',
+        role: 'Papers · Abstracts · Posters',
+        groups: [
+          {
+            heading: 'Peer-Reviewed Papers',
+            items: [
+              'First author — Training Regimen of an Elite Ultramarathon Runner: the lead-up to the 24-hour world record. International Journal of Sports Physiology and Performance, 2024',
+              'First author — How accurately do fitness watches count wheelchair pushes? A systematic review. Cureus, 2023',
+              'Effects of COVID-19 on syringe service programs in the United States: a scoping review. Cureus, 2023',
             ],
           },
           {
-            heading: 'The Data Thread',
+            heading: 'Published Abstracts',
             items: [
-              'Data science degree at NYU Stern',
-              'Research assistant, NYU Langone: emergency department data (EMR, Excel, VBA)',
-              'Healthcare consulting analyst, Willis Towers Watson — Python and VBA models cut modeling time 75%; $30M+ client budgets',
-              'Now in medicine: The PM&R Files, 53 data-driven visual essays on rehab',
+              'Anabolic steroid-induced cardiomyopathy. Journal of Osteopathic Medicine, 2024',
+              'Personalized medicine in systemic lupus erythematosus. Journal of Osteopathic Medicine, 2024',
+              'Severe heat stroke and end-organ damage. Journal of Osteopathic Medicine, 2024',
+              'Research quality of incoming osteopathic medical students. Journal of Osteopathic Medicine, 2023',
+            ],
+          },
+          {
+            heading: 'Posters & Presentations',
+            items: [
+              'Inclusion body myositis: diagnostic challenges and rehab strategies — AAP Annual Meeting, 2024',
+              'Transverse myelitis misdiagnosed as Guillain-Barré: the role of IVIG — AOCPMR Mid-Year, 2024',
+              'Trends in Medicare reimbursement for interventional pain procedures, 2014–2024 — AOCPMR Mid-Year, 2024',
+              'Herpes zoster lumbosacral radiculopathy: early treatment and pain management — ACP Florida, 2024',
+              'Stroke history and social determinants of health across all 67 Florida counties — FOMA, 2023',
+              'Community health needs in Tampa Bay — Global Surgery Student Alliance, 2024',
+              'Fitness-watch wheelchair push counts — 3rd place, SOMA Research Symposium, 2022',
+              'Building a disability-inclusive curriculum — Disability Advocacy & Community in Medicine Conference, 2022',
+              'Improving continuity of care at the NSU Free Clinic — PCOM, 2022',
+              'In progress: systematic reviews on postpartum return to running and backyard ultrarunning; an immune-mediated necrotizing myositis case report',
             ],
           },
         ],
       },
       {
-        period: '2021 – Now',
-        place: 'Research & Publications',
-        role: 'Papers · Abstracts · Policy',
-        points: [
-          '3 peer-reviewed papers: International Journal of Sports Physiology and Performance (2024), Cureus (2023)',
-          'First author on the training behind the 24-hour ultrarunning world record, and on how accurately fitness watches count wheelchair pushes',
-          '4 published abstracts; 15+ poster and oral presentations (AAP, AOCPMR, OMED)',
-          '8 medical policy resolutions adopted by SOMA and the AOA',
-          'In progress: systematic reviews on postpartum return to running and backyard ultrarunning; an IMNM case report',
-        ],
-      },
-      {
-        period: '2020 – 2025',
-        place: 'The Road to PM&R',
-        role: 'Clinics · Volunteering · Patients',
-        points: [
-          'Physical therapy aide: Performance Therapy Center and Body Logic Clinic',
-          'Therapy volunteer, Stay In Step Brain & Spinal Cord Injury Recovery Center',
-          'Adaptive sports volunteer, Wounded Warriors',
-          'Medical volunteer, Special Olympics Florida',
+        period: '2021 – 2025',
+        place: 'Advocacy & Policy',
+        role: 'SOMA · AOA',
+        groups: [
+          {
+            heading: 'Leadership',
+            items: [
+              'President, SOMA chapter at NSU-KPCOM — Golden Tibia Award, best young chapter of the year (2023)',
+              'Omega Beta Iota, national political honors society',
+              'Social Media Chair, AOCPMR (national)',
+            ],
+          },
+          {
+            heading: 'Policy — resolutions adopted by SOMA & the AOA',
+            items: [
+              'Support for long-COVID research',
+              'Parental leave for medical students',
+              'Functional language in technical standards for students with disabilities',
+              'Over-the-counter oral contraceptive access (AOA policy)',
+              'Emergency contraception education in osteopathic training',
+              'Amending the AOA policy on "relapse" language',
+            ],
+          },
         ],
       },
       {
         period: '2025 – Now',
-        place: 'Memorial Healthcare System · Florida',
-        role: 'PM&R Resident Physician, PGY-2',
+        place: 'Physician',
+        role: 'PM&R Resident, PGY-2 · Memorial Healthcare System',
         points: [
-          'Focus: neurorehabilitation, spinal cord injury, gait and recovery',
-          'Member: AAPM&R, Association of Academic Physiatrists, AOCPMR, FSPMR',
+          'Current PM&R resident physician (PGY-2) in South Florida',
+          'Focus: neurorehabilitation, spinal cord injury, gait and recovery, pain medicine, sports medicine',
         ],
       },
       {
         period: '2026 – Now',
-        place: 'The PM&R Files',
-        role: 'Creator',
+        place: 'Founder & Author',
+        role: 'Data-driven visual essays on rehabilitation medicine',
         points: [
-          '53 data-driven visual essays on rehabilitation medicine',
-          'Rehab, explained by the numbers — read them at thepmrfiles.org',
-        ],
-      },
-      {
-        period: '2016 – Now',
-        place: 'Freelance Photographer',
-        role: 'Travel · Wildlife · Events',
-        points: [
-          '500+ photographs licensed to buyers worldwide',
-          'Featured by the Bolivia and Peru tourism boards',
-          'Photography published on 30+ sites; shot on a Sony a7R II',
-        ],
-        groups: [
-          {
-            heading: 'Jonny Byrne',
-            sub: '@jonnybyrne',
-            links: SOCIAL_LINKS,
-          },
+          '53 interactive essays that explain rehab medicine with data and visuals',
+          'Read them at thepmrfiles.org',
         ],
       },
       {
@@ -307,43 +401,15 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
         ],
       },
       {
-        period: '2021 – Now',
-        place: 'U.S. National Parks',
-        role: '31 of 63 visited',
-        points: [
-          'Collects the official brochure from every park he visits',
-          'The visits became Parks World, a true-scale 3D atlas on his site',
-        ],
-      },
-      {
-        period: '2013 – Now',
-        place: 'Five Continents',
-        role: 'North America · South America · Europe · Asia · Oceania',
-        points: [
-          'Backpacked South America end to end',
-          'Three months living out of a Jeep on the U.S. West Coast',
-          'Half a year in Sydney; six years in New York City',
-        ],
-      },
-      {
         period: '2014 – Now',
         place: 'Runner & Ultrarunner',
-        role: 'NCAA cross-country to 54-mile ultras',
+        role: 'Ultramarathoner',
         points: [
-          'Marathon best 3:03, Honolulu · 3 marathons, 14 half marathons',
           '54.17 miles at the Last of the Felascans backyard ultra (2026)',
-          'Clearwater Distance Classic 50K: 2nd in age group, top 10 overall (2023)',
+          'Tied 2nd place, 6-hour race (2026)',
+          '2nd in age group, top 10 overall — Clearwater Distance Classic 50K (2023)',
+          '3 marathons, 14 half marathons',
           'NCAA Division III cross-country, NYU',
-        ],
-      },
-      {
-        period: 'Toronto → Hollywood, FL',
-        place: 'Canadian, Based in Florida',
-        role: 'Toronto · Los Angeles · New York · Tampa',
-        points: [
-          'Born in Toronto, raised in Los Angeles',
-          'Medical school in Tampa; residency in South Florida',
-          'Couples-matched with his wife Sarah, an EM resident',
         ],
       },
     ],

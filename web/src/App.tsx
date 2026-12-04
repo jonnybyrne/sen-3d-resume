@@ -5,7 +5,6 @@ import * as THREE from 'three'
 import Scene from './scene/Scene'
 import NoiseOverlay from './ui/NoiseOverlay'
 import Resume from './ui/Resume'
-import Works from './ui/Works'
 import LoadingScreen from './ui/LoadingScreen'
 import { useStore } from './store'
 
@@ -94,18 +93,6 @@ function LangToggle({ lang, onToggle }: { lang: Lang; onToggle: () => void }) {
 export default function App() {
   const [lang, setLang] = useState<Lang>('en')
   const { scrollY } = useScroll()
-  // 作品区蒙层：以作品区顶部从视口底进入到视口中部的进度，驱动 3D 渐暗 + 模糊
-  const worksRef = useRef(null)
-  const { scrollYProgress: worksProgress } = useScroll({
-    target: worksRef,
-    offset: ['start end', 'start center'],
-  })
-  const fogBg = useTransform(
-    worksProgress,
-    [0, 1],
-    ['rgba(8, 11, 18, 0)', 'rgba(8, 11, 18, 0.41)'] // 压暗减半（原 0.82）
-  )
-  const fogBlur = useTransform(worksProgress, [0, 1], ['blur(0px)', 'blur(10px)'])
   // 滚动渐暗：离开首屏后压暗 3D 场景，保证履历文字可读
   const scrimOpacity = useTransform(scrollY, [0, 520], [0, 0.4])
   // 首屏滚动提示随之淡出
@@ -141,13 +128,6 @@ export default function App() {
 
       {/* 滚动渐暗蒙层 */}
       <motion.div className="scrim" style={{ opacity: scrimOpacity }} aria-hidden="true" />
-
-      {/* 作品区固定蒙层：仅压暗（减半），模糊先注释掉 */}
-      <motion.div
-        className="stage-fog"
-        style={{ background: fogBg /* , backdropFilter: fogBlur, WebkitBackdropFilter: fogBlur */ }}
-        aria-hidden="true"
-      />
 
       {/* 固定磨砂右轨（进入履历区淡入） */}
       <motion.div className="glass-rail" style={{ opacity: railOpacity }} aria-hidden="true" />
@@ -185,7 +165,6 @@ export default function App() {
       <main className="content">
         <Hero lang={lang} cueOpacity={cueOpacity} />
         <Resume lang={lang} />
-        <Works lang={lang} innerRef={worksRef} />
       </main>
 
       <footer className="site-credit">
