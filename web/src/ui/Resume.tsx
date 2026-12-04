@@ -44,19 +44,53 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
     title: 'Résumé',
     entries: [
       {
-        period: '2016 – Now',
-        place: 'Freelance Photographer',
-        role: 'Travel · Wildlife · Events',
-        points: [
-          '500+ photographs licensed to buyers worldwide',
-          'Featured by the Bolivia and Peru tourism boards',
-          'Shot on a Sony a7R II with prime lenses',
-        ],
+        period: '2014 – 2025',
+        place: 'Education',
+        role: 'NYU Stern → Nova Southeastern KPCOM',
         groups: [
           {
-            heading: 'Jonny Byrne',
-            sub: '@jonnybyrne',
-            links: SOCIAL_LINKS,
+            heading: 'Nova Southeastern — KPCOM',
+            sub: 'D.O., May 2025',
+            items: [
+              'Schreier Family Changing Lives Scholarship',
+              'AOA Presidential Leadership Award nominee, 2023',
+              'Omega Beta Iota, national political honors society',
+            ],
+          },
+          {
+            heading: 'NYU Stern School of Business',
+            sub: 'B.S., May 2018',
+            items: [
+              'Business Computing & Data Science; pre-med track, chemistry minor',
+              "Dean's List 2016, 2017 · Study abroad: Sydney, Australia",
+            ],
+          },
+          {
+            heading: 'Research & Publications',
+            items: [
+              '3 peer-reviewed papers: International Journal of Sports Physiology and Performance (2024), Cureus (2023)',
+              '4 published abstracts; 15+ poster and oral presentations (AAP, AOCPMR, OMED)',
+              '8 medical policy resolutions adopted by SOMA and the AOA',
+              'Current: systematic reviews on postpartum return to running and backyard ultrarunning; an IMNM case report',
+            ],
+          },
+          {
+            heading: 'Leadership',
+            items: [
+              'President, SOMA chapter — Golden Tibia Award, best young chapter of the year (2023)',
+              'Social Media Chair, AOCPMR (national)',
+              'Co-founder, NSU PM&R Interest Group',
+              'Legislative Liaison, Council of Student Government Presidents',
+            ],
+          },
+          {
+            heading: 'The Data Thread',
+            items: [
+              'Data science degree at NYU Stern',
+              'Research assistant, NYU Langone: emergency department data (EMR, Excel, VBA)',
+              'Healthcare consulting analyst, Willis Towers Watson — Python and VBA models cut modeling time 75%; $30M+ client budgets',
+              'Now in medicine: The PM&R Files, 53 data-driven visual essays on rehab',
+            ],
           },
         ],
       },
@@ -66,44 +100,65 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
         role: '31 of 63 visited',
         points: [
           'Collects the official brochure from every park he visits',
-          '32 parks still to go',
           'The visits became Parks World, a true-scale 3D atlas on his site',
         ],
       },
       {
-        period: '2013 – Now',
-        place: 'Five Continents',
-        role: 'North America · South America · Europe · Asia · Oceania',
+        period: '2016 – Now',
+        place: 'Photographer & Author',
+        role: 'Five continents · Travel · Wildlife · Events',
         points: [
-          'Backpacked South America end to end',
-          'Three months living out of a Jeep on the U.S. West Coast',
+          '500+ photographs licensed to buyers worldwide',
+          'Featured by the Bolivia and Peru tourism boards',
+          'Photography published on 30+ sites; shot on a Sony a7R II',
+        ],
+        groups: [
+          {
+            heading: 'Frozen Pint',
+            sub: 'Published author',
+            items: [
+              'Ninja Creami cookbook: 100+ recipes, all under 500 calories',
+              'Paperback on Amazon, 2nd edition (2026)',
+            ],
+          },
+          {
+            heading: 'Jonny Byrne',
+            sub: '@jonnybyrne',
+            links: SOCIAL_LINKS,
+          },
         ],
       },
       {
         period: '2025 – Now',
         place: 'Memorial Healthcare System · Florida',
-        role: 'PM&R Resident Physician',
+        role: 'PM&R Resident Physician, PGY-2',
         points: [
-          'Focus: neurorehabilitation and spinal cord injury',
-          "Builds The PM&R Files, data-driven visual essays on rehab medicine",
+          'Focus: neurorehabilitation, spinal cord injury, gait and recovery',
+          'Physical therapy aide before med school: Performance Therapy Center and Body Logic Clinic',
+          'Therapy volunteer, Stay In Step Brain & Spinal Cord Injury Recovery Center',
+          'Adaptive sports volunteer, Wounded Warriors; medical volunteer, Special Olympics Florida',
         ],
       },
       {
-        period: '2023 – Now',
-        place: 'Ultrarunner',
-        role: 'Ultramarathon finisher',
+        period: '2014 – Now',
+        place: 'Runner & Ultrarunner',
+        role: 'NCAA cross-country to 54-mile ultras',
         points: [
-          '54 miles at the Last of the Felascans backyard ultra',
-          'Marathon best 3:03, in Honolulu',
+          'Marathon best 3:03, Honolulu · 3 marathons, 14 half marathons',
+          '54.17 miles at the Last of the Felascans backyard ultra (2026)',
+          'Clearwater Distance Classic 50K: 2nd in age group, top 10 overall (2023)',
+          'NCAA Division III cross-country, NYU',
         ],
       },
       {
         period: 'Toronto → Hollywood, FL',
         place: 'Canadian, Based in Florida',
-        role: 'The maple leaf stays',
+        role: 'Toronto · Los Angeles · New York · Tampa',
         points: [
           'Born in Toronto, raised in Los Angeles',
-          'Six years in New York City, med school in Tampa',
+          'Six years in New York City, half a year in Sydney',
+          'Three months living out of a Jeep on the U.S. West Coast; backpacked South America end to end',
+          'Couples-matched to South Florida with his wife Sarah, an EM resident',
         ],
       },
     ],
@@ -112,19 +167,53 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
     title: 'Résumé',
     entries: [
       {
-        period: '2016 – Now',
-        place: 'Freelance Photographer',
-        role: 'Travel · Wildlife · Events',
-        points: [
-          '500+ photographs licensed to buyers worldwide',
-          'Featured by the Bolivia and Peru tourism boards',
-          'Shot on a Sony a7R II with prime lenses',
-        ],
+        period: '2014 – 2025',
+        place: 'Education',
+        role: 'NYU Stern → Nova Southeastern KPCOM',
         groups: [
           {
-            heading: 'Jonny Byrne',
-            sub: '@jonnybyrne',
-            links: SOCIAL_LINKS,
+            heading: 'Nova Southeastern — KPCOM',
+            sub: 'D.O., May 2025',
+            items: [
+              'Schreier Family Changing Lives Scholarship',
+              'AOA Presidential Leadership Award nominee, 2023',
+              'Omega Beta Iota, national political honors society',
+            ],
+          },
+          {
+            heading: 'NYU Stern School of Business',
+            sub: 'B.S., May 2018',
+            items: [
+              'Business Computing & Data Science; pre-med track, chemistry minor',
+              "Dean's List 2016, 2017 · Study abroad: Sydney, Australia",
+            ],
+          },
+          {
+            heading: 'Research & Publications',
+            items: [
+              '3 peer-reviewed papers: International Journal of Sports Physiology and Performance (2024), Cureus (2023)',
+              '4 published abstracts; 15+ poster and oral presentations (AAP, AOCPMR, OMED)',
+              '8 medical policy resolutions adopted by SOMA and the AOA',
+              'Current: systematic reviews on postpartum return to running and backyard ultrarunning; an IMNM case report',
+            ],
+          },
+          {
+            heading: 'Leadership',
+            items: [
+              'President, SOMA chapter — Golden Tibia Award, best young chapter of the year (2023)',
+              'Social Media Chair, AOCPMR (national)',
+              'Co-founder, NSU PM&R Interest Group',
+              'Legislative Liaison, Council of Student Government Presidents',
+            ],
+          },
+          {
+            heading: 'The Data Thread',
+            items: [
+              'Data science degree at NYU Stern',
+              'Research assistant, NYU Langone: emergency department data (EMR, Excel, VBA)',
+              'Healthcare consulting analyst, Willis Towers Watson — Python and VBA models cut modeling time 75%; $30M+ client budgets',
+              'Now in medicine: The PM&R Files, 53 data-driven visual essays on rehab',
+            ],
           },
         ],
       },
@@ -134,44 +223,65 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
         role: '31 of 63 visited',
         points: [
           'Collects the official brochure from every park he visits',
-          '32 parks still to go',
           'The visits became Parks World, a true-scale 3D atlas on his site',
         ],
       },
       {
-        period: '2013 – Now',
-        place: 'Five Continents',
-        role: 'North America · South America · Europe · Asia · Oceania',
+        period: '2016 – Now',
+        place: 'Photographer & Author',
+        role: 'Five continents · Travel · Wildlife · Events',
         points: [
-          'Backpacked South America end to end',
-          'Three months living out of a Jeep on the U.S. West Coast',
+          '500+ photographs licensed to buyers worldwide',
+          'Featured by the Bolivia and Peru tourism boards',
+          'Photography published on 30+ sites; shot on a Sony a7R II',
+        ],
+        groups: [
+          {
+            heading: 'Frozen Pint',
+            sub: 'Published author',
+            items: [
+              'Ninja Creami cookbook: 100+ recipes, all under 500 calories',
+              'Paperback on Amazon, 2nd edition (2026)',
+            ],
+          },
+          {
+            heading: 'Jonny Byrne',
+            sub: '@jonnybyrne',
+            links: SOCIAL_LINKS,
+          },
         ],
       },
       {
         period: '2025 – Now',
         place: 'Memorial Healthcare System · Florida',
-        role: 'PM&R Resident Physician',
+        role: 'PM&R Resident Physician, PGY-2',
         points: [
-          'Focus: neurorehabilitation and spinal cord injury',
-          "Builds The PM&R Files, data-driven visual essays on rehab medicine",
+          'Focus: neurorehabilitation, spinal cord injury, gait and recovery',
+          'Physical therapy aide before med school: Performance Therapy Center and Body Logic Clinic',
+          'Therapy volunteer, Stay In Step Brain & Spinal Cord Injury Recovery Center',
+          'Adaptive sports volunteer, Wounded Warriors; medical volunteer, Special Olympics Florida',
         ],
       },
       {
-        period: '2023 – Now',
-        place: 'Ultrarunner',
-        role: 'Ultramarathon finisher',
+        period: '2014 – Now',
+        place: 'Runner & Ultrarunner',
+        role: 'NCAA cross-country to 54-mile ultras',
         points: [
-          '54 miles at the Last of the Felascans backyard ultra',
-          'Marathon best 3:03, in Honolulu',
+          'Marathon best 3:03, Honolulu · 3 marathons, 14 half marathons',
+          '54.17 miles at the Last of the Felascans backyard ultra (2026)',
+          'Clearwater Distance Classic 50K: 2nd in age group, top 10 overall (2023)',
+          'NCAA Division III cross-country, NYU',
         ],
       },
       {
         period: 'Toronto → Hollywood, FL',
         place: 'Canadian, Based in Florida',
-        role: 'The maple leaf stays',
+        role: 'Toronto · Los Angeles · New York · Tampa',
         points: [
           'Born in Toronto, raised in Los Angeles',
-          'Six years in New York City, med school in Tampa',
+          'Six years in New York City, half a year in Sydney',
+          'Three months living out of a Jeep on the U.S. West Coast; backpacked South America end to end',
+          'Couples-matched to South Florida with his wife Sarah, an EM resident',
         ],
       },
     ],
