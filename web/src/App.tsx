@@ -25,13 +25,13 @@ const COPY = {
   en: {
     title: 'About Jonny',
     paragraphs: [
-      "I'm Jonny — a PM&R resident physician in South Florida and a travel photographer. My days are rehab medicine; my free time is national parks, finish lines, and good light. My photographs have been licensed around the world. Scroll on, and the stickers tell the rest.",
+      "I'm Jonny — a PM&R resident physician in Miami and a travel photographer. My days are rehab medicine; my free time is national parks, finish lines, and good light. My photographs have been licensed around the world. Scroll on, and the stickers tell the rest.",
     ],
   },
   zh: {
     title: 'About Jonny',
     paragraphs: [
-      "I'm Jonny — a PM&R resident physician in South Florida and a travel photographer. My days are rehab medicine; my free time is national parks, finish lines, and good light. My photographs have been licensed around the world. Scroll on, and the stickers tell the rest.",
+      "I'm Jonny — a PM&R resident physician in Miami and a travel photographer. My days are rehab medicine; my free time is national parks, finish lines, and good light. My photographs have been licensed around the world. Scroll on, and the stickers tell the rest.",
     ],
   },
 }
@@ -155,7 +155,7 @@ export default function App() {
         </div>
         <div className="hero-meta hm-tr">Portfolio — 2026</div>
         <div className="hero-meta hm-bl">Code · Art · Play</div>
-        <div className="hero-meta hm-right">Based in Hollywood, Florida</div>
+        <div className="hero-meta hm-right">Based in Miami, Florida</div>
       </motion.div>
 
       {/* 全屏胶片噪点蒙层（multiply 混合） */}
@@ -165,6 +165,28 @@ export default function App() {
       <main className="content">
         <Hero lang={lang} cueOpacity={cueOpacity} />
         <Resume lang={lang} />
+        {/* 结尾段：相机拉远 + 收尾卡（Scene 以 .wk-gallery 元素驱动尾段帧） */}
+        <section className="wk-gallery finale">
+          <div className="finale-card">
+            <div className="finale-kicker">THE STORY SO FAR</div>
+            <h2 className="finale-title">That's me.</h2>
+            <p className="finale-line">
+              Still being written — more races, more essays, more parks.
+            </p>
+            <div className="finale-links">
+              <a href="mailto:jonathanabyrne1@gmail.com">Email</a>
+              <a href="https://www.instagram.com/jonnybyrne" target="_blank" rel="noreferrer">
+                Instagram
+              </a>
+              <a href="https://thepmrfiles.org" target="_blank" rel="noreferrer">
+                The PM&R Files
+              </a>
+              <a href="https://jonnybyrne.com" target="_blank" rel="noreferrer">
+                Photography
+              </a>
+            </div>
+          </div>
+        </section>
       </main>
 
       <footer className="site-credit">

@@ -1551,3 +1551,127 @@ canvas {
 .site-credit a:hover {
   color: rgba(244, 241, 234, 0.95);
 }
+
+/* ——— About v5: lived timeline stops, book cover, finale ——— */
+.tl-logo-chip img {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+}
+.tl-stops {
+  list-style: none;
+  margin: 14px 0 4px;
+  padding: 0 0 0 6px;
+  position: relative;
+}
+.tl-stops::before {
+  content: '';
+  position: absolute;
+  left: 11px;
+  top: 10px;
+  bottom: 10px;
+  width: 2px;
+  background: linear-gradient(180deg, rgba(214, 40, 45, 0.85), rgba(120, 140, 180, 0.35));
+  border-radius: 2px;
+}
+.tl-stop {
+  position: relative;
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  padding: 7px 0 7px 26px;
+}
+.tl-stop-dot {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  width: 10px;
+  height: 10px;
+  margin-top: -5px;
+  border-radius: 50%;
+  background: #d6282d;
+  box-shadow: 0 0 0 3px rgba(214, 40, 45, 0.22);
+}
+.tl-stop:last-child .tl-stop-dot {
+  background: #f5b231;
+  box-shadow: 0 0 0 3px rgba(245, 178, 49, 0.25);
+}
+.tl-stop-city {
+  font-weight: 700;
+  font-size: 1.02rem;
+  white-space: nowrap;
+}
+.tl-stop-note {
+  opacity: 0.72;
+  font-size: 0.92rem;
+}
+.tl-cover {
+  display: inline-block;
+  margin: 14px 0 4px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.tl-cover:hover {
+  transform: translateY(-3px) rotate(-1deg);
+  box-shadow: 0 16px 34px rgba(0, 0, 0, 0.55);
+}
+.tl-cover img {
+  display: block;
+  width: 118px;
+  height: auto;
+}
+.finale {
+  min-height: 135vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12vh 20px 18vh;
+}
+.finale-card {
+  text-align: center;
+  max-width: 560px;
+  padding: 44px 40px;
+  border-radius: 22px;
+  background: rgba(13, 18, 30, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+}
+.finale-kicker {
+  letter-spacing: 0.34em;
+  font-size: 0.72rem;
+  font-weight: 700;
+  opacity: 0.65;
+}
+.finale-title {
+  font-size: clamp(2.4rem, 6vw, 3.6rem);
+  margin: 14px 0 10px;
+  font-weight: 800;
+}
+.finale-line {
+  opacity: 0.8;
+  line-height: 1.55;
+  margin: 0 0 26px;
+}
+.finale-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+.finale-links a {
+  padding: 9px 18px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  color: inherit;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+.finale-links a:hover {
+  background: rgba(255, 255, 255, 0.12);
+  transform: translateY(-2px);
+}

@@ -32,46 +32,51 @@ interface ResumeGroup {
   links?: { id: string; label: string; href: string }[]
 }
 interface ResumeEntry {
-  period: string
+  period?: string
   place: string
   role?: string
   logo?: { src: string; alt: string }
   points?: string[]
+  stops?: { city: string; note: string }[]
+  cover?: { src: string; alt: string; href: string }
   groups?: ResumeGroup[]
 }
 const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
   en: {
-    title: 'Résumé',
+    title: 'About',
     entries: [
       {
-        period: 'Toronto → Hollywood, FL',
         place: "Where I've Lived",
-        role: 'Born in Toronto · Now in South Florida',
+        role: 'Born in Toronto · Now in Miami',
+        logo: { src: 'stickers/sticker-1-leaf.png', alt: 'Maple leaf sticker' },
+        stops: [
+          { city: 'Toronto', note: 'Born here' },
+          { city: 'Los Angeles', note: 'Grew up in Newbury Park' },
+          { city: 'New York City', note: 'Six years — NYU, then work' },
+          { city: 'Sydney', note: 'Half a year in Australia' },
+          { city: 'Tampa', note: 'Medical school' },
+          { city: 'Miami', note: 'Residency — home for now' },
+        ],
         points: [
-          'Born in Toronto, Canada',
-          'Moved to Los Angeles — grew up in Newbury Park, California',
-          'New York City for six years — NYU, then work',
-          'Tampa for medical school',
-          'Now in South Florida — Hollywood, in the Miami area',
           'Couples-matched for residency with his wife Sarah, an EM resident',
         ],
       },
       {
-        period: '2013 – Now',
         place: 'Travel',
         role: 'Five continents · 31 of 63 U.S. national parks',
+        logo: { src: 'stickers/sticker-2-globe.png', alt: 'Globe sticker' },
         points: [
           'Three months living out of a Jeep on the U.S. West Coast',
           'Backpacked South America end to end',
-          'Half a year living in Sydney, Australia; New Zealand on the road',
+          'Five continents traveled and photographed',
           'Collects the official brochure from every national park visited — 31 of 63 so far',
           'The parks became Parks World, a true-scale 3D atlas on jonnybyrne.com',
         ],
       },
       {
-        period: '2016 – Now',
         place: 'Photography',
         role: 'Freelance photographer',
+        logo: { src: 'stickers/sticker-3-camera.png', alt: 'Camera sticker' },
         points: [
           'Events photographer in New York City',
           "Cover photographer for NYU Stern's Social Impact Magazine",
@@ -88,9 +93,9 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
         ],
       },
       {
-        period: '2014 – 2025',
         place: 'Education',
         role: 'NYU Stern → Nova Southeastern KPCOM',
+        logo: { src: 'stickers/sticker-4-cap.png', alt: 'Graduation cap sticker' },
         groups: [
           {
             heading: 'NYU Stern School of Business',
@@ -111,9 +116,9 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
         ],
       },
       {
-        period: '2017 – 2020',
         place: 'Data & Consulting',
         role: 'Healthcare Consulting Analyst',
+        logo: { src: 'stickers/sticker-5-chart.png', alt: 'Chart sticker' },
         points: [
           'Healthcare Consulting Analyst, Willis Towers Watson, New York',
           'Helped manage $30M+ healthcare budgets for Fortune 500 clients',
@@ -122,9 +127,9 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
         ],
       },
       {
-        period: '2022 – Now',
         place: 'Research & Publications',
         role: 'Papers · Abstracts · Posters',
+        logo: { src: 'stickers/sticker-6-book.png', alt: 'Book sticker' },
         groups: [
           {
             heading: 'Peer-Reviewed Papers',
@@ -161,9 +166,9 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
         ],
       },
       {
-        period: '2021 – 2025',
         place: 'Advocacy & Policy',
         role: 'SOMA · AOA',
+        logo: { src: 'stickers/sticker-7-megaphone.png', alt: 'Megaphone sticker' },
         groups: [
           {
             heading: 'Leadership',
@@ -187,36 +192,43 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
         ],
       },
       {
-        period: '2025 – Now',
         place: 'Physician',
         role: 'PM&R Resident, PGY-2 · Memorial Healthcare System',
+        logo: { src: 'stickers/sticker-8-steth.png', alt: 'Stethoscope sticker' },
         points: [
-          'Current PM&R resident physician (PGY-2) in South Florida',
+          'Current PM&R resident physician (PGY-2) in Miami',
           'Focus: neurorehabilitation, spinal cord injury, gait and recovery, pain medicine, sports medicine',
         ],
-      },
-      {
-        period: '2026 – Now',
-        place: 'Founder & Author',
-        role: 'Data-driven visual essays on rehabilitation medicine',
-        points: [
-          '53 interactive essays that explain rehab medicine with data and visuals',
-          'Read them at thepmrfiles.org',
+        groups: [
+          {
+            heading: 'Also: founder & author of data-driven visual essays on rehabilitation medicine',
+            items: [
+              '53 interactive essays that explain rehab with data and visuals',
+              'Read them at thepmrfiles.org',
+            ],
+          },
         ],
       },
       {
-        period: '2026',
         place: 'Frozen Pint',
         role: 'Published author',
+        logo: { src: 'stickers/sticker-9-pint.png', alt: 'Ice cream pint sticker' },
         points: [
           'Ninja Creami cookbook: 100+ recipes, all under 500 calories',
           'Paperback on Amazon, 2nd edition (2026)',
         ],
+        cover: { src: 'works/covers/frozen-pint.jpg', alt: 'Frozen Pint cookbook cover', href: 'https://www.amazon.com/dp/B0HP1NGPGQ' },
+        groups: [
+          {
+            heading: 'Frozen Pint on Amazon',
+            link: 'https://www.amazon.com/dp/B0HP1NGPGQ',
+          },
+        ],
       },
       {
-        period: '2014 – Now',
         place: 'Runner & Ultrarunner',
         role: 'Ultramarathoner',
+        logo: { src: 'stickers/sticker-10-shoe.png', alt: 'Running shoe sticker' },
         points: [
           '54.17 miles at the Last of the Felascans backyard ultra (2026)',
           'Tied 2nd place, 6-hour race (2026)',
@@ -228,37 +240,40 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
     ],
   },
   zh: {
-    title: 'Résumé',
+    title: 'About',
     entries: [
       {
-        period: 'Toronto → Hollywood, FL',
         place: "Where I've Lived",
-        role: 'Born in Toronto · Now in South Florida',
+        role: 'Born in Toronto · Now in Miami',
+        logo: { src: 'stickers/sticker-1-leaf.png', alt: 'Maple leaf sticker' },
+        stops: [
+          { city: 'Toronto', note: 'Born here' },
+          { city: 'Los Angeles', note: 'Grew up in Newbury Park' },
+          { city: 'New York City', note: 'Six years — NYU, then work' },
+          { city: 'Sydney', note: 'Half a year in Australia' },
+          { city: 'Tampa', note: 'Medical school' },
+          { city: 'Miami', note: 'Residency — home for now' },
+        ],
         points: [
-          'Born in Toronto, Canada',
-          'Moved to Los Angeles — grew up in Newbury Park, California',
-          'New York City for six years — NYU, then work',
-          'Tampa for medical school',
-          'Now in South Florida — Hollywood, in the Miami area',
           'Couples-matched for residency with his wife Sarah, an EM resident',
         ],
       },
       {
-        period: '2013 – Now',
         place: 'Travel',
         role: 'Five continents · 31 of 63 U.S. national parks',
+        logo: { src: 'stickers/sticker-2-globe.png', alt: 'Globe sticker' },
         points: [
           'Three months living out of a Jeep on the U.S. West Coast',
           'Backpacked South America end to end',
-          'Half a year living in Sydney, Australia; New Zealand on the road',
+          'Five continents traveled and photographed',
           'Collects the official brochure from every national park visited — 31 of 63 so far',
           'The parks became Parks World, a true-scale 3D atlas on jonnybyrne.com',
         ],
       },
       {
-        period: '2016 – Now',
         place: 'Photography',
         role: 'Freelance photographer',
+        logo: { src: 'stickers/sticker-3-camera.png', alt: 'Camera sticker' },
         points: [
           'Events photographer in New York City',
           "Cover photographer for NYU Stern's Social Impact Magazine",
@@ -275,9 +290,9 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
         ],
       },
       {
-        period: '2014 – 2025',
         place: 'Education',
         role: 'NYU Stern → Nova Southeastern KPCOM',
+        logo: { src: 'stickers/sticker-4-cap.png', alt: 'Graduation cap sticker' },
         groups: [
           {
             heading: 'NYU Stern School of Business',
@@ -298,9 +313,9 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
         ],
       },
       {
-        period: '2017 – 2020',
         place: 'Data & Consulting',
         role: 'Healthcare Consulting Analyst',
+        logo: { src: 'stickers/sticker-5-chart.png', alt: 'Chart sticker' },
         points: [
           'Healthcare Consulting Analyst, Willis Towers Watson, New York',
           'Helped manage $30M+ healthcare budgets for Fortune 500 clients',
@@ -309,9 +324,9 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
         ],
       },
       {
-        period: '2022 – Now',
         place: 'Research & Publications',
         role: 'Papers · Abstracts · Posters',
+        logo: { src: 'stickers/sticker-6-book.png', alt: 'Book sticker' },
         groups: [
           {
             heading: 'Peer-Reviewed Papers',
@@ -348,9 +363,9 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
         ],
       },
       {
-        period: '2021 – 2025',
         place: 'Advocacy & Policy',
         role: 'SOMA · AOA',
+        logo: { src: 'stickers/sticker-7-megaphone.png', alt: 'Megaphone sticker' },
         groups: [
           {
             heading: 'Leadership',
@@ -374,36 +389,43 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
         ],
       },
       {
-        period: '2025 – Now',
         place: 'Physician',
         role: 'PM&R Resident, PGY-2 · Memorial Healthcare System',
+        logo: { src: 'stickers/sticker-8-steth.png', alt: 'Stethoscope sticker' },
         points: [
-          'Current PM&R resident physician (PGY-2) in South Florida',
+          'Current PM&R resident physician (PGY-2) in Miami',
           'Focus: neurorehabilitation, spinal cord injury, gait and recovery, pain medicine, sports medicine',
         ],
-      },
-      {
-        period: '2026 – Now',
-        place: 'Founder & Author',
-        role: 'Data-driven visual essays on rehabilitation medicine',
-        points: [
-          '53 interactive essays that explain rehab medicine with data and visuals',
-          'Read them at thepmrfiles.org',
+        groups: [
+          {
+            heading: 'Also: founder & author of data-driven visual essays on rehabilitation medicine',
+            items: [
+              '53 interactive essays that explain rehab with data and visuals',
+              'Read them at thepmrfiles.org',
+            ],
+          },
         ],
       },
       {
-        period: '2026',
         place: 'Frozen Pint',
         role: 'Published author',
+        logo: { src: 'stickers/sticker-9-pint.png', alt: 'Ice cream pint sticker' },
         points: [
           'Ninja Creami cookbook: 100+ recipes, all under 500 calories',
           'Paperback on Amazon, 2nd edition (2026)',
         ],
+        cover: { src: 'works/covers/frozen-pint.jpg', alt: 'Frozen Pint cookbook cover', href: 'https://www.amazon.com/dp/B0HP1NGPGQ' },
+        groups: [
+          {
+            heading: 'Frozen Pint on Amazon',
+            link: 'https://www.amazon.com/dp/B0HP1NGPGQ',
+          },
+        ],
       },
       {
-        period: '2014 – Now',
         place: 'Runner & Ultrarunner',
         role: 'Ultramarathoner',
+        logo: { src: 'stickers/sticker-10-shoe.png', alt: 'Running shoe sticker' },
         points: [
           '54.17 miles at the Last of the Felascans backyard ultra (2026)',
           'Tied 2nd place, 6-hour race (2026)',
@@ -508,9 +530,6 @@ function Entry({ entry, index }: { entry: ResumeEntry; index: number }) {
           用普通 div（非 motion）：framer 变体经 React context 穿透它，叶子元素仍是
           tl-entry 的直接 stagger 子级，入场动画与包裹前完全一致。 */}
       <div className="tl-body">
-        <motion.div className="tl-period" variants={itemV}>
-          {entry.period}
-        </motion.div>
         <motion.div className="tl-head" variants={itemV}>
           {entry.logo && (
             <span className="tl-logo-chip">
@@ -524,12 +543,34 @@ function Entry({ entry, index }: { entry: ResumeEntry; index: number }) {
             {entry.role}
           </motion.div>
         )}
+        {entry.stops && (
+          <motion.ol className="tl-stops" variants={itemV}>
+            {entry.stops.map((s, i) => (
+              <li key={i} className="tl-stop">
+                <span className="tl-stop-dot" aria-hidden="true" />
+                <span className="tl-stop-city">{s.city}</span>
+                <span className="tl-stop-note">{s.note}</span>
+              </li>
+            ))}
+          </motion.ol>
+        )}
         {entry.points && (
           <motion.ul className="tl-points" variants={itemV}>
             {entry.points.map((p, i) => (
               <li key={i}>{p}</li>
             ))}
           </motion.ul>
+        )}
+        {entry.cover && (
+          <motion.a
+            className="tl-cover"
+            variants={itemV}
+            href={entry.cover.href}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img src={entry.cover.src} alt={entry.cover.alt} loading="lazy" />
+          </motion.a>
         )}
         {entry.groups && entry.groups.map((g, i) => <Group key={i} group={g} />)}
       </div>
