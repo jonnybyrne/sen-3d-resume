@@ -129,8 +129,8 @@ function Man2({
     dwell: 0.35,
     parallax: 4,
     parallaxEase: 0.1,
-    mobilePullback: 1.2,
-    mobileTimelineShift: 0.12,
+    mobilePullback: 1.35,
+    mobileTimelineShift: 0.0,
   }
 
   const eye = {

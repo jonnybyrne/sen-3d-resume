@@ -1675,3 +1675,44 @@ canvas {
   background: rgba(255, 255, 255, 0.12);
   transform: translateY(-2px);
 }
+
+/* ---------- v6: stat tiles + bold point leads + mobile hero text ---------- */
+.tl-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 10px;
+  margin-top: 14px;
+}
+.tl-stat {
+  background: var(--card-bg);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 12px 14px;
+}
+.tl-stat-n {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--ink);
+}
+.tl-stat-l {
+  margin-top: 4px;
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: var(--ink-2);
+}
+.tl-point-head {
+  font-weight: 700;
+  color: var(--ink);
+}
+@media (max-width: 640px) {
+  .about-title {
+    font-size: 42px;
+  }
+  .about-body {
+    font-size: 16px;
+    line-height: 1.55;
+    max-width: 92vw;
+  }
+}

@@ -37,6 +37,7 @@ interface ResumeEntry {
   role?: string
   logo?: { src: string; alt: string }
   points?: string[]
+  stats?: { n: string; l: string }[]
   stops?: { city: string; note: string }[]
   cover?: { src: string; alt: string; href: string }
   groups?: ResumeGroup[]
@@ -48,193 +49,196 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
       {
         place: "Where I've Lived",
         role: 'Born in Toronto · Now in Miami',
-        logo: { src: 'stickers/sticker-1-leaf.png', alt: 'Maple leaf sticker' },
+        logo: { src: 'stickers/leaf.png', alt: 'Maple leaf sticker' },
         stops: [
           { city: 'Toronto', note: 'Born here' },
           { city: 'Los Angeles', note: 'Grew up in Newbury Park' },
           { city: 'New York City', note: 'Six years — NYU, then work' },
-          { city: 'Sydney', note: 'Half a year in Australia' },
           { city: 'Tampa', note: 'Medical school' },
           { city: 'Miami', note: 'Residency — home for now' },
-        ],
-        points: [
-          'Couples-matched for residency with his wife Sarah, an EM resident',
         ],
       },
       {
         place: 'Travel',
-        role: 'Five continents · 31 of 63 U.S. national parks',
-        logo: { src: 'stickers/sticker-2-globe.png', alt: 'Globe sticker' },
+        role: 'Five continents, mostly on foot',
+        logo: { src: 'stickers/globe.png', alt: 'Globe sticker' },
         points: [
-          'Three months living out of a Jeep on the U.S. West Coast',
-          'Backpacked South America end to end',
-          'Five continents traveled and photographed',
-          'Collects the official brochure from every national park visited — 31 of 63 so far',
-          'The parks became Parks World, a true-scale 3D atlas on jonnybyrne.com',
+          'The Jeep months — three months living out of a Jeep, up the U.S. West Coast',
+          'South America — backpacked end to end',
+          'Five continents — traveled and photographed across all of them',
+          'National parks — 31 of 63 visited, official brochure collected at every one',
+          'Parks World — the parks, rebuilt as a true-scale 3D atlas on jonnybyrne.com',
         ],
       },
       {
         place: 'Photography',
-        role: 'Freelance photographer',
-        logo: { src: 'stickers/sticker-3-camera.png', alt: 'Camera sticker' },
+        role: 'Freelance travel & event photographer',
+        logo: { src: 'stickers/camera.png', alt: 'Camera sticker' },
         points: [
-          'Events photographer in New York City',
-          "Cover photographer for NYU Stern's Social Impact Magazine",
-          'Team photographer on commercial shoots abroad — parasailing and sandboarding in Huacachina, Peru',
-          'Featured by the Bolivia and Peru tourism boards',
-          '500+ photographs sold and licensed to buyers worldwide',
+          'New York City — events photographer across the city',
+          'Magazine cover — shot the cover of NYU Stern’s Social Impact Magazine, and served as its photographer',
+          'Commercial shoots abroad — parasailing and sandboarding in Huacachina, Peru',
+          'Tourism boards — featured by the Bolivia and Peru tourism boards',
+          '500+ photos — sold and licensed to buyers around the world',
         ],
         groups: [
           {
-            heading: 'Jonny Byrne',
-            sub: '@jonnybyrne',
-            links: SOCIAL_LINKS,
+            heading: 'Follow the work',
+            links: [
+              { id: 'ig', label: '@jonnybyrne on Instagram', href: 'https://www.instagram.com/jonnybyrne' },
+              { id: 'site', label: 'jonnybyrne.com', href: 'https://jonnybyrne.com' },
+            ],
           },
         ],
       },
       {
         place: 'Education',
-        role: 'NYU Stern → Nova Southeastern KPCOM',
-        logo: { src: 'stickers/sticker-4-cap.png', alt: 'Graduation cap sticker' },
+        role: 'Business first, then medicine',
+        logo: { src: 'stickers/cap.png', alt: 'Graduation cap sticker' },
         groups: [
           {
             heading: 'NYU Stern School of Business',
             sub: 'B.S., May 2018',
             items: [
-              'Business Computing & Data Science; pre-med track, chemistry minor',
-              "Dean's List 2016, 2017 · Study abroad: Sydney, Australia",
+              'Business Computing & Data Science; Chemistry minor; pre-med track',
+              "Dean's List (2016, 2017)",
+              'Semester abroad at NYU Sydney, Australia',
+              'NCAA Division III cross-country athlete',
             ],
           },
           {
             heading: 'Nova Southeastern — KPCOM',
-            sub: 'D.O., May 2025',
+            sub: 'Medical school',
             items: [
-              'Schreier Family Changing Lives Scholarship',
-              'AOA Presidential Leadership Award nominee, 2023',
+              'Dr. Matthew Schreier Memorial Scholarship, Osteopathic Medicine',
+              'AOA Presidential Leadership Award nominee (2023)',
             ],
           },
         ],
       },
       {
         place: 'Data & Consulting',
-        role: 'Healthcare Consulting Analyst',
-        logo: { src: 'stickers/sticker-5-chart.png', alt: 'Chart sticker' },
+        role: 'The numbers thread',
+        logo: { src: 'stickers/chart.png', alt: 'Chart sticker' },
         points: [
-          'Healthcare Consulting Analyst, Willis Towers Watson, New York',
-          'Helped manage $30M+ healthcare budgets for Fortune 500 clients',
-          'Python and VBA models that cut modeling time by 75%',
-          'Research assistant, NYU Langone: emergency department data (EMR, Excel, VBA)',
+          'Willis Towers Watson — Healthcare Consulting Analyst in New York',
+          '$30M+ — healthcare budgets managed for Fortune 500 clients',
+          '75% faster — Python and VBA models that cut modeling time',
+          'NYU Langone — research assistant on emergency department data',
         ],
       },
       {
         place: 'Research & Publications',
-        role: 'Papers · Abstracts · Posters',
-        logo: { src: 'stickers/sticker-6-book.png', alt: 'Book sticker' },
+        role: 'Published in sports physiology & rehab',
+        logo: { src: 'stickers/book.png', alt: 'Book sticker' },
         groups: [
           {
             heading: 'Peer-Reviewed Papers',
             items: [
-              'First author — Training Regimen of an Elite Ultramarathon Runner: the lead-up to the 24-hour world record. International Journal of Sports Physiology and Performance, 2024',
-              'First author — How accurately do fitness watches count wheelchair pushes? A systematic review. Cureus, 2023',
-              'Effects of COVID-19 on syringe service programs in the United States: a scoping review. Cureus, 2023',
+              'International Journal of Sports Physiology and Performance (2024) — 24-hour world-record performances vs. the competition: what changed?',
+              'Cureus (2023) — wheelchair push training in spinal cord injury: systematic review',
+              'Cureus (2023) — attitudes toward syringe services programs in the U.S.: review',
             ],
           },
           {
             heading: 'Published Abstracts',
             items: [
-              'Anabolic steroid-induced cardiomyopathy. Journal of Osteopathic Medicine, 2024',
-              'Personalized medicine in systemic lupus erythematosus. Journal of Osteopathic Medicine, 2024',
-              'Severe heat stroke and end-organ damage. Journal of Osteopathic Medicine, 2024',
-              'Research quality of incoming osteopathic medical students. Journal of Osteopathic Medicine, 2023',
+              'Journal of Osteopathic Medicine (2023) — predictors of 24-hour record performances',
+              'Journal of Osteopathic Medicine (2023) — syringe services programs review',
+              'Journal of Osteopathic Medicine (2023) — burnout, imposter syndrome & perfectionism',
+              'Journal of Osteopathic Medicine (2022) — pre-participation physicals & sudden cardiac death',
             ],
           },
           {
             heading: 'Posters & Presentations',
             items: [
-              'Inclusion body myositis: diagnostic challenges and rehab strategies — AAP Annual Meeting, 2024',
-              'Transverse myelitis misdiagnosed as Guillain-Barré: the role of IVIG — AOCPMR Mid-Year, 2024',
-              'Trends in Medicare reimbursement for interventional pain procedures, 2014–2024 — AOCPMR Mid-Year, 2024',
-              'Herpes zoster lumbosacral radiculopathy: early treatment and pain management — ACP Florida, 2024',
-              'Stroke history and social determinants of health across all 67 Florida counties — FOMA, 2023',
-              'Community health needs in Tampa Bay — Global Surgery Student Alliance, 2024',
-              'Fitness-watch wheelchair push counts — 3rd place, SOMA Research Symposium, 2022',
-              'Building a disability-inclusive curriculum — Disability Advocacy & Community in Medicine Conference, 2022',
-              'Improving continuity of care at the NSU Free Clinic — PCOM, 2022',
-              'In progress: systematic reviews on postpartum return to running and backyard ultrarunning; an immune-mediated necrotizing myositis case report',
+              'Florida Osteopathic Medical Association, Poster Session (2023)',
+              'Nova Southeastern Research Day, Poster Session (2023)',
+              'International Society of Physical and Rehabilitation Medicine — World Congress, Sydney (2024)',
+              'Advocacy and Future Trends — plenary talk, World Congress of Physical & Rehabilitation Medicine, Sydney (2024)',
+              'Sexual Health for the Person With Spinal Cord Injury — AAP Annual Assembly, San Diego (2025)',
+              'Association of Academic Physiatrists Annual Meeting, Phoenix (2025)',
+              'FMA Poster Symposium (2022)',
+              'NSU Student Research Festival (2022)',
+              'NSU Research Day (2022)',
+              'In progress: systematic reviews on postpartum return to running and backyard ultrarunning, and a case report of immune-mediated necrotizing myositis after heart transplant',
             ],
           },
         ],
       },
       {
         place: 'Advocacy & Policy',
-        role: 'SOMA · AOA',
-        logo: { src: 'stickers/sticker-7-megaphone.png', alt: 'Megaphone sticker' },
+        role: 'Student leader & health policy voice',
+        logo: { src: 'stickers/megaphone.png', alt: 'Megaphone sticker' },
         groups: [
           {
             heading: 'Leadership',
             items: [
-              'President, SOMA chapter at NSU-KPCOM — Golden Tibia Award, best young chapter of the year (2023)',
-              'Omega Beta Iota, national political honors society',
-              'Social Media Chair, AOCPMR (national)',
+              'Chapter President, Student Osteopathic Medical Association (SOMA), NSU-KPCOM (2022 to 2023)',
+              'Golden Tibia Award (2023) — SOMA Chapter of the Year under his presidency',
+              'Omega Beta Iota, National Osteopathic Political Honor Society (inducted 2023)',
+              'Social Media Chair, AOCPMR (2022)',
             ],
           },
           {
-            heading: 'Policy — resolutions adopted by SOMA & the AOA',
+            heading: 'Policy — resolutions adopted by SOMA & the AOA House of Delegates',
             items: [
-              'Support for long-COVID research',
-              'Parental leave for medical students',
-              'Functional language in technical standards for students with disabilities',
-              'Over-the-counter oral contraceptive access (AOA policy)',
-              'Emergency contraception education in osteopathic training',
-              'Amending the AOA policy on "relapse" language',
+              'Increasing access to naloxone (Narcan) on public transit',
+              'Reducing stigma against people who use substances (H-324-A/23)',
+              'Improving mental health screening and treatment in older adults',
+              'Improving access to care for patients with disabilities (H-352-A/23)',
+              'Integrating social determinants of health into medical school curricula',
+              'Addressing health misinformation on social media',
             ],
           },
         ],
       },
       {
         place: 'Physician',
-        role: 'PM&R Resident, PGY-2 · Memorial Healthcare System',
-        logo: { src: 'stickers/sticker-8-steth.png', alt: 'Stethoscope sticker' },
+        role: 'PM&R resident physician, PGY-2 · Miami',
+        logo: { src: 'stickers/stetho.png', alt: 'Stethoscope sticker' },
         points: [
-          'Current PM&R resident physician (PGY-2) in Miami',
-          'Focus: neurorehabilitation, spinal cord injury, gait and recovery, pain medicine, sports medicine',
+          'PGY-2 — current PM&R resident physician in Miami',
+          'Focus — neurorehabilitation, spinal cord injury, gait and recovery, pain medicine, sports medicine',
         ],
         groups: [
           {
-            heading: 'Also: founder & author of data-driven visual essays on rehabilitation medicine',
-            items: [
-              '53 interactive essays that explain rehab with data and visuals',
-              'Read them at thepmrfiles.org',
-            ],
+            heading: 'Also',
+            sub: 'Founder & author of data-driven visual essays on rehabilitation medicine — 53 interactive essays, one per topic',
+            links: [{ id: 'pmr', label: 'thepmrfiles.org', href: 'https://thepmrfiles.org' }],
           },
         ],
       },
       {
-        place: 'Frozen Pint',
-        role: 'Published author',
-        logo: { src: 'stickers/sticker-9-pint.png', alt: 'Ice cream pint sticker' },
+        place: 'Author',
+        role: 'Published cookbook author',
+        logo: { src: 'stickers/pint.png', alt: 'Frozen Pint sticker' },
         points: [
-          'Ninja Creami cookbook: 100+ recipes, all under 500 calories',
-          'Paperback on Amazon, 2nd edition (2026)',
+          'Frozen Pint — a Ninja Creami cookbook, every pint under 500 calories',
+          '2nd edition — paperback on Amazon (2026)',
         ],
-        cover: { src: 'works/covers/frozen-pint.jpg', alt: 'Frozen Pint cookbook cover', href: 'https://www.amazon.com/dp/B0HP1NGPGQ' },
+        cover: {
+          src: 'works/covers/frozen-pint.jpg',
+          alt: 'Frozen Pint cookbook cover',
+          href: 'https://www.amazon.com/dp/B0HP1NGPGQ',
+        },
         groups: [
           {
-            heading: 'Frozen Pint on Amazon',
-            link: 'https://www.amazon.com/dp/B0HP1NGPGQ',
+            heading: 'Get the book',
+            links: [{ id: 'amz', label: 'Frozen Pint on Amazon', href: 'https://www.amazon.com/dp/B0HP1NGPGQ' }],
           },
         ],
       },
       {
         place: 'Runner & Ultrarunner',
-        role: 'Ultramarathoner',
-        logo: { src: 'stickers/sticker-10-shoe.png', alt: 'Running shoe sticker' },
-        points: [
-          '54.17 miles at the Last of the Felascans backyard ultra (2026)',
-          'Tied 2nd place, 6-hour race (2026)',
-          '2nd in age group, top 10 overall — Clearwater Distance Classic 50K (2023)',
-          '3 marathons, 14 half marathons',
-          'NCAA Division III cross-country, NYU',
+        role: 'Ultramarathon finisher',
+        logo: { src: 'stickers/shoe.png', alt: 'Running shoe sticker' },
+        stats: [
+          { n: '54.17 mi', l: 'Last of the Felascans backyard ultra (2026)' },
+          { n: 'Tied 2nd', l: '6-hour race (2026)' },
+          { n: '2nd', l: 'Age group, Clearwater 50K (2023) · top 10 overall' },
+          { n: '3 / 14', l: 'Marathons / half marathons finished' },
+          { n: 'NCAA', l: 'Division III cross-country at NYU' },
         ],
       },
     ],
@@ -245,193 +249,196 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
       {
         place: "Where I've Lived",
         role: 'Born in Toronto · Now in Miami',
-        logo: { src: 'stickers/sticker-1-leaf.png', alt: 'Maple leaf sticker' },
+        logo: { src: 'stickers/leaf.png', alt: 'Maple leaf sticker' },
         stops: [
           { city: 'Toronto', note: 'Born here' },
           { city: 'Los Angeles', note: 'Grew up in Newbury Park' },
           { city: 'New York City', note: 'Six years — NYU, then work' },
-          { city: 'Sydney', note: 'Half a year in Australia' },
           { city: 'Tampa', note: 'Medical school' },
           { city: 'Miami', note: 'Residency — home for now' },
-        ],
-        points: [
-          'Couples-matched for residency with his wife Sarah, an EM resident',
         ],
       },
       {
         place: 'Travel',
-        role: 'Five continents · 31 of 63 U.S. national parks',
-        logo: { src: 'stickers/sticker-2-globe.png', alt: 'Globe sticker' },
+        role: 'Five continents, mostly on foot',
+        logo: { src: 'stickers/globe.png', alt: 'Globe sticker' },
         points: [
-          'Three months living out of a Jeep on the U.S. West Coast',
-          'Backpacked South America end to end',
-          'Five continents traveled and photographed',
-          'Collects the official brochure from every national park visited — 31 of 63 so far',
-          'The parks became Parks World, a true-scale 3D atlas on jonnybyrne.com',
+          'The Jeep months — three months living out of a Jeep, up the U.S. West Coast',
+          'South America — backpacked end to end',
+          'Five continents — traveled and photographed across all of them',
+          'National parks — 31 of 63 visited, official brochure collected at every one',
+          'Parks World — the parks, rebuilt as a true-scale 3D atlas on jonnybyrne.com',
         ],
       },
       {
         place: 'Photography',
-        role: 'Freelance photographer',
-        logo: { src: 'stickers/sticker-3-camera.png', alt: 'Camera sticker' },
+        role: 'Freelance travel & event photographer',
+        logo: { src: 'stickers/camera.png', alt: 'Camera sticker' },
         points: [
-          'Events photographer in New York City',
-          "Cover photographer for NYU Stern's Social Impact Magazine",
-          'Team photographer on commercial shoots abroad — parasailing and sandboarding in Huacachina, Peru',
-          'Featured by the Bolivia and Peru tourism boards',
-          '500+ photographs sold and licensed to buyers worldwide',
+          'New York City — events photographer across the city',
+          'Magazine cover — shot the cover of NYU Stern’s Social Impact Magazine, and served as its photographer',
+          'Commercial shoots abroad — parasailing and sandboarding in Huacachina, Peru',
+          'Tourism boards — featured by the Bolivia and Peru tourism boards',
+          '500+ photos — sold and licensed to buyers around the world',
         ],
         groups: [
           {
-            heading: 'Jonny Byrne',
-            sub: '@jonnybyrne',
-            links: SOCIAL_LINKS,
+            heading: 'Follow the work',
+            links: [
+              { id: 'ig', label: '@jonnybyrne on Instagram', href: 'https://www.instagram.com/jonnybyrne' },
+              { id: 'site', label: 'jonnybyrne.com', href: 'https://jonnybyrne.com' },
+            ],
           },
         ],
       },
       {
         place: 'Education',
-        role: 'NYU Stern → Nova Southeastern KPCOM',
-        logo: { src: 'stickers/sticker-4-cap.png', alt: 'Graduation cap sticker' },
+        role: 'Business first, then medicine',
+        logo: { src: 'stickers/cap.png', alt: 'Graduation cap sticker' },
         groups: [
           {
             heading: 'NYU Stern School of Business',
             sub: 'B.S., May 2018',
             items: [
-              'Business Computing & Data Science; pre-med track, chemistry minor',
-              "Dean's List 2016, 2017 · Study abroad: Sydney, Australia",
+              'Business Computing & Data Science; Chemistry minor; pre-med track',
+              "Dean's List (2016, 2017)",
+              'Semester abroad at NYU Sydney, Australia',
+              'NCAA Division III cross-country athlete',
             ],
           },
           {
             heading: 'Nova Southeastern — KPCOM',
-            sub: 'D.O., May 2025',
+            sub: 'Medical school',
             items: [
-              'Schreier Family Changing Lives Scholarship',
-              'AOA Presidential Leadership Award nominee, 2023',
+              'Dr. Matthew Schreier Memorial Scholarship, Osteopathic Medicine',
+              'AOA Presidential Leadership Award nominee (2023)',
             ],
           },
         ],
       },
       {
         place: 'Data & Consulting',
-        role: 'Healthcare Consulting Analyst',
-        logo: { src: 'stickers/sticker-5-chart.png', alt: 'Chart sticker' },
+        role: 'The numbers thread',
+        logo: { src: 'stickers/chart.png', alt: 'Chart sticker' },
         points: [
-          'Healthcare Consulting Analyst, Willis Towers Watson, New York',
-          'Helped manage $30M+ healthcare budgets for Fortune 500 clients',
-          'Python and VBA models that cut modeling time by 75%',
-          'Research assistant, NYU Langone: emergency department data (EMR, Excel, VBA)',
+          'Willis Towers Watson — Healthcare Consulting Analyst in New York',
+          '$30M+ — healthcare budgets managed for Fortune 500 clients',
+          '75% faster — Python and VBA models that cut modeling time',
+          'NYU Langone — research assistant on emergency department data',
         ],
       },
       {
         place: 'Research & Publications',
-        role: 'Papers · Abstracts · Posters',
-        logo: { src: 'stickers/sticker-6-book.png', alt: 'Book sticker' },
+        role: 'Published in sports physiology & rehab',
+        logo: { src: 'stickers/book.png', alt: 'Book sticker' },
         groups: [
           {
             heading: 'Peer-Reviewed Papers',
             items: [
-              'First author — Training Regimen of an Elite Ultramarathon Runner: the lead-up to the 24-hour world record. International Journal of Sports Physiology and Performance, 2024',
-              'First author — How accurately do fitness watches count wheelchair pushes? A systematic review. Cureus, 2023',
-              'Effects of COVID-19 on syringe service programs in the United States: a scoping review. Cureus, 2023',
+              'International Journal of Sports Physiology and Performance (2024) — 24-hour world-record performances vs. the competition: what changed?',
+              'Cureus (2023) — wheelchair push training in spinal cord injury: systematic review',
+              'Cureus (2023) — attitudes toward syringe services programs in the U.S.: review',
             ],
           },
           {
             heading: 'Published Abstracts',
             items: [
-              'Anabolic steroid-induced cardiomyopathy. Journal of Osteopathic Medicine, 2024',
-              'Personalized medicine in systemic lupus erythematosus. Journal of Osteopathic Medicine, 2024',
-              'Severe heat stroke and end-organ damage. Journal of Osteopathic Medicine, 2024',
-              'Research quality of incoming osteopathic medical students. Journal of Osteopathic Medicine, 2023',
+              'Journal of Osteopathic Medicine (2023) — predictors of 24-hour record performances',
+              'Journal of Osteopathic Medicine (2023) — syringe services programs review',
+              'Journal of Osteopathic Medicine (2023) — burnout, imposter syndrome & perfectionism',
+              'Journal of Osteopathic Medicine (2022) — pre-participation physicals & sudden cardiac death',
             ],
           },
           {
             heading: 'Posters & Presentations',
             items: [
-              'Inclusion body myositis: diagnostic challenges and rehab strategies — AAP Annual Meeting, 2024',
-              'Transverse myelitis misdiagnosed as Guillain-Barré: the role of IVIG — AOCPMR Mid-Year, 2024',
-              'Trends in Medicare reimbursement for interventional pain procedures, 2014–2024 — AOCPMR Mid-Year, 2024',
-              'Herpes zoster lumbosacral radiculopathy: early treatment and pain management — ACP Florida, 2024',
-              'Stroke history and social determinants of health across all 67 Florida counties — FOMA, 2023',
-              'Community health needs in Tampa Bay — Global Surgery Student Alliance, 2024',
-              'Fitness-watch wheelchair push counts — 3rd place, SOMA Research Symposium, 2022',
-              'Building a disability-inclusive curriculum — Disability Advocacy & Community in Medicine Conference, 2022',
-              'Improving continuity of care at the NSU Free Clinic — PCOM, 2022',
-              'In progress: systematic reviews on postpartum return to running and backyard ultrarunning; an immune-mediated necrotizing myositis case report',
+              'Florida Osteopathic Medical Association, Poster Session (2023)',
+              'Nova Southeastern Research Day, Poster Session (2023)',
+              'International Society of Physical and Rehabilitation Medicine — World Congress, Sydney (2024)',
+              'Advocacy and Future Trends — plenary talk, World Congress of Physical & Rehabilitation Medicine, Sydney (2024)',
+              'Sexual Health for the Person With Spinal Cord Injury — AAP Annual Assembly, San Diego (2025)',
+              'Association of Academic Physiatrists Annual Meeting, Phoenix (2025)',
+              'FMA Poster Symposium (2022)',
+              'NSU Student Research Festival (2022)',
+              'NSU Research Day (2022)',
+              'In progress: systematic reviews on postpartum return to running and backyard ultrarunning, and a case report of immune-mediated necrotizing myositis after heart transplant',
             ],
           },
         ],
       },
       {
         place: 'Advocacy & Policy',
-        role: 'SOMA · AOA',
-        logo: { src: 'stickers/sticker-7-megaphone.png', alt: 'Megaphone sticker' },
+        role: 'Student leader & health policy voice',
+        logo: { src: 'stickers/megaphone.png', alt: 'Megaphone sticker' },
         groups: [
           {
             heading: 'Leadership',
             items: [
-              'President, SOMA chapter at NSU-KPCOM — Golden Tibia Award, best young chapter of the year (2023)',
-              'Omega Beta Iota, national political honors society',
-              'Social Media Chair, AOCPMR (national)',
+              'Chapter President, Student Osteopathic Medical Association (SOMA), NSU-KPCOM (2022 to 2023)',
+              'Golden Tibia Award (2023) — SOMA Chapter of the Year under his presidency',
+              'Omega Beta Iota, National Osteopathic Political Honor Society (inducted 2023)',
+              'Social Media Chair, AOCPMR (2022)',
             ],
           },
           {
-            heading: 'Policy — resolutions adopted by SOMA & the AOA',
+            heading: 'Policy — resolutions adopted by SOMA & the AOA House of Delegates',
             items: [
-              'Support for long-COVID research',
-              'Parental leave for medical students',
-              'Functional language in technical standards for students with disabilities',
-              'Over-the-counter oral contraceptive access (AOA policy)',
-              'Emergency contraception education in osteopathic training',
-              'Amending the AOA policy on "relapse" language',
+              'Increasing access to naloxone (Narcan) on public transit',
+              'Reducing stigma against people who use substances (H-324-A/23)',
+              'Improving mental health screening and treatment in older adults',
+              'Improving access to care for patients with disabilities (H-352-A/23)',
+              'Integrating social determinants of health into medical school curricula',
+              'Addressing health misinformation on social media',
             ],
           },
         ],
       },
       {
         place: 'Physician',
-        role: 'PM&R Resident, PGY-2 · Memorial Healthcare System',
-        logo: { src: 'stickers/sticker-8-steth.png', alt: 'Stethoscope sticker' },
+        role: 'PM&R resident physician, PGY-2 · Miami',
+        logo: { src: 'stickers/stetho.png', alt: 'Stethoscope sticker' },
         points: [
-          'Current PM&R resident physician (PGY-2) in Miami',
-          'Focus: neurorehabilitation, spinal cord injury, gait and recovery, pain medicine, sports medicine',
+          'PGY-2 — current PM&R resident physician in Miami',
+          'Focus — neurorehabilitation, spinal cord injury, gait and recovery, pain medicine, sports medicine',
         ],
         groups: [
           {
-            heading: 'Also: founder & author of data-driven visual essays on rehabilitation medicine',
-            items: [
-              '53 interactive essays that explain rehab with data and visuals',
-              'Read them at thepmrfiles.org',
-            ],
+            heading: 'Also',
+            sub: 'Founder & author of data-driven visual essays on rehabilitation medicine — 53 interactive essays, one per topic',
+            links: [{ id: 'pmr', label: 'thepmrfiles.org', href: 'https://thepmrfiles.org' }],
           },
         ],
       },
       {
-        place: 'Frozen Pint',
-        role: 'Published author',
-        logo: { src: 'stickers/sticker-9-pint.png', alt: 'Ice cream pint sticker' },
+        place: 'Author',
+        role: 'Published cookbook author',
+        logo: { src: 'stickers/pint.png', alt: 'Frozen Pint sticker' },
         points: [
-          'Ninja Creami cookbook: 100+ recipes, all under 500 calories',
-          'Paperback on Amazon, 2nd edition (2026)',
+          'Frozen Pint — a Ninja Creami cookbook, every pint under 500 calories',
+          '2nd edition — paperback on Amazon (2026)',
         ],
-        cover: { src: 'works/covers/frozen-pint.jpg', alt: 'Frozen Pint cookbook cover', href: 'https://www.amazon.com/dp/B0HP1NGPGQ' },
+        cover: {
+          src: 'works/covers/frozen-pint.jpg',
+          alt: 'Frozen Pint cookbook cover',
+          href: 'https://www.amazon.com/dp/B0HP1NGPGQ',
+        },
         groups: [
           {
-            heading: 'Frozen Pint on Amazon',
-            link: 'https://www.amazon.com/dp/B0HP1NGPGQ',
+            heading: 'Get the book',
+            links: [{ id: 'amz', label: 'Frozen Pint on Amazon', href: 'https://www.amazon.com/dp/B0HP1NGPGQ' }],
           },
         ],
       },
       {
         place: 'Runner & Ultrarunner',
-        role: 'Ultramarathoner',
-        logo: { src: 'stickers/sticker-10-shoe.png', alt: 'Running shoe sticker' },
-        points: [
-          '54.17 miles at the Last of the Felascans backyard ultra (2026)',
-          'Tied 2nd place, 6-hour race (2026)',
-          '2nd in age group, top 10 overall — Clearwater Distance Classic 50K (2023)',
-          '3 marathons, 14 half marathons',
-          'NCAA Division III cross-country, NYU',
+        role: 'Ultramarathon finisher',
+        logo: { src: 'stickers/shoe.png', alt: 'Running shoe sticker' },
+        stats: [
+          { n: '54.17 mi', l: 'Last of the Felascans backyard ultra (2026)' },
+          { n: 'Tied 2nd', l: '6-hour race (2026)' },
+          { n: '2nd', l: 'Age group, Clearwater 50K (2023) · top 10 overall' },
+          { n: '3 / 14', l: 'Marathons / half marathons finished' },
+          { n: 'NCAA', l: 'Division III cross-country at NYU' },
         ],
       },
     ],
@@ -554,11 +561,34 @@ function Entry({ entry, index }: { entry: ResumeEntry; index: number }) {
             ))}
           </motion.ol>
         )}
+        {entry.stats && (
+          <motion.div className="tl-stats" variants={itemV}>
+            {entry.stats.map((s, i) => (
+              <div className="tl-stat" key={i}>
+                <div className="tl-stat-n">{s.n}</div>
+                <div className="tl-stat-l">{s.l}</div>
+              </div>
+            ))}
+          </motion.div>
+        )}
         {entry.points && (
           <motion.ul className="tl-points" variants={itemV}>
-            {entry.points.map((p, i) => (
-              <li key={i}>{p}</li>
-            ))}
+            {entry.points.map((p, i) => {
+              const cut = p.indexOf(' — ')
+              return (
+                <li key={i}>
+                  {cut > 0 ? (
+                    <>
+                      <span className="tl-point-head">{p.slice(0, cut)}</span>
+                      {' — '}
+                      {p.slice(cut + 3)}
+                    </>
+                  ) : (
+                    p
+                  )}
+                </li>
+              )
+            })}
           </motion.ul>
         )}
         {entry.cover && (
