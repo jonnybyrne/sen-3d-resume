@@ -85,7 +85,7 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
           {
             heading: 'Follow the work',
             links: [
-              { id: 'ig', label: '@jonnybyrne on Instagram', href: 'https://www.instagram.com/jonnybyrne' },
+              { id: 'instagram', label: '@jonnybyrne on Instagram', href: 'https://www.instagram.com/jonnybyrne' },
               { id: 'site', label: 'jonnybyrne.com', href: 'https://jonnybyrne.com' },
             ],
           },
@@ -285,7 +285,7 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
           {
             heading: 'Follow the work',
             links: [
-              { id: 'ig', label: '@jonnybyrne on Instagram', href: 'https://www.instagram.com/jonnybyrne' },
+              { id: 'instagram', label: '@jonnybyrne on Instagram', href: 'https://www.instagram.com/jonnybyrne' },
               { id: 'site', label: 'jonnybyrne.com', href: 'https://jonnybyrne.com' },
             ],
           },
@@ -501,6 +501,19 @@ function Group({ group }: { group: ResumeGroup }) {
         <div className="tl-logos">
           {group.links.map((l) => {
             const Icon = SOCIAL_ICONS[l.id as keyof typeof SOCIAL_ICONS]
+            if (!Icon) {
+              return (
+                <a
+                  key={l.id}
+                  className="tl-logo tl-logo-text"
+                  href={l.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  {l.label}
+                </a>
+              )
+            }
             return (
               <a
                 key={l.id}
