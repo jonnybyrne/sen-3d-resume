@@ -49,7 +49,7 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
       {
         place: "Where I've Lived",
         role: 'Born in Toronto · Now in Miami',
-        logo: { src: 'stickers/leaf.png', alt: 'Maple leaf sticker' },
+        logo: { src: 'stickers/sticker-1-leaf.png', alt: 'Maple leaf sticker' },
         stops: [
           { city: 'Toronto', note: 'Born here' },
           { city: 'Los Angeles', note: 'Grew up in Newbury Park' },
@@ -61,7 +61,7 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
       {
         place: 'Travel',
         role: 'Five continents, mostly on foot',
-        logo: { src: 'stickers/globe.png', alt: 'Globe sticker' },
+        logo: { src: 'stickers/sticker-2-globe.png', alt: 'Globe sticker' },
         points: [
           'The Jeep months — three months living out of a Jeep, up the U.S. West Coast',
           'South America — backpacked end to end',
@@ -73,7 +73,7 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
       {
         place: 'Photography',
         role: 'Freelance travel & event photographer',
-        logo: { src: 'stickers/camera.png', alt: 'Camera sticker' },
+        logo: { src: 'stickers/sticker-3-camera.png', alt: 'Camera sticker' },
         points: [
           'New York City — events photographer across the city',
           'Magazine cover — shot the cover of NYU Stern’s Social Impact Magazine, and served as its photographer',
@@ -94,7 +94,7 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
       {
         place: 'Education',
         role: 'Business first, then medicine',
-        logo: { src: 'stickers/cap.png', alt: 'Graduation cap sticker' },
+        logo: { src: 'stickers/sticker-4-cap.png', alt: 'Graduation cap sticker' },
         groups: [
           {
             heading: 'NYU Stern School of Business',
@@ -119,7 +119,7 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
       {
         place: 'Data & Consulting',
         role: 'The numbers thread',
-        logo: { src: 'stickers/chart.png', alt: 'Chart sticker' },
+        logo: { src: 'stickers/sticker-5-chart.png', alt: 'Chart sticker' },
         points: [
           'Willis Towers Watson — Healthcare Consulting Analyst in New York',
           '$30M+ — healthcare budgets managed for Fortune 500 clients',
@@ -130,7 +130,7 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
       {
         place: 'Research & Publications',
         role: 'Published in sports physiology & rehab',
-        logo: { src: 'stickers/book.png', alt: 'Book sticker' },
+        logo: { src: 'stickers/sticker-6-book.png', alt: 'Book sticker' },
         groups: [
           {
             heading: 'Peer-Reviewed Papers',
@@ -169,7 +169,7 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
       {
         place: 'Advocacy & Policy',
         role: 'Student leader & health policy voice',
-        logo: { src: 'stickers/megaphone.png', alt: 'Megaphone sticker' },
+        logo: { src: 'stickers/sticker-7-megaphone.png', alt: 'Megaphone sticker' },
         groups: [
           {
             heading: 'Leadership',
@@ -196,7 +196,7 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
       {
         place: 'Physician',
         role: 'PM&R resident physician, PGY-2 · Miami',
-        logo: { src: 'stickers/stetho.png', alt: 'Stethoscope sticker' },
+        logo: { src: 'stickers/sticker-8-steth.png', alt: 'Stethoscope sticker' },
         points: [
           'PGY-2 — current PM&R resident physician in Miami',
           'Focus — neurorehabilitation, spinal cord injury, gait and recovery, pain medicine, sports medicine',
@@ -212,7 +212,7 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
       {
         place: 'Author',
         role: 'Published cookbook author',
-        logo: { src: 'stickers/pint.png', alt: 'Frozen Pint sticker' },
+        logo: { src: 'stickers/sticker-9-pint.png', alt: 'Frozen Pint sticker' },
         points: [
           'Frozen Pint — a Ninja Creami cookbook, every pint under 500 calories',
           '2nd edition — paperback on Amazon (2026)',
@@ -232,7 +232,7 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
       {
         place: 'Runner & Ultrarunner',
         role: 'Ultramarathon finisher',
-        logo: { src: 'stickers/shoe.png', alt: 'Running shoe sticker' },
+        logo: { src: 'stickers/sticker-10-shoe.png', alt: 'Running shoe sticker' },
         stats: [
           { n: '54.17 mi', l: 'Last of the Felascans backyard ultra (2026)' },
           { n: 'Tied 2nd', l: '6-hour race (2026)' },
@@ -249,7 +249,7 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
       {
         place: "Where I've Lived",
         role: 'Born in Toronto · Now in Miami',
-        logo: { src: 'stickers/leaf.png', alt: 'Maple leaf sticker' },
+        logo: { src: 'stickers/sticker-1-leaf.png', alt: 'Maple leaf sticker' },
         stops: [
           { city: 'Toronto', note: 'Born here' },
           { city: 'Los Angeles', note: 'Grew up in Newbury Park' },
@@ -261,7 +261,7 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
       {
         place: 'Travel',
         role: 'Five continents, mostly on foot',
-        logo: { src: 'stickers/globe.png', alt: 'Globe sticker' },
+        logo: { src: 'stickers/sticker-2-globe.png', alt: 'Globe sticker' },
         points: [
           'The Jeep months — three months living out of a Jeep, up the U.S. West Coast',
           'South America — backpacked end to end',
@@ -273,7 +273,7 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
       {
         place: 'Photography',
         role: 'Freelance travel & event photographer',
-        logo: { src: 'stickers/camera.png', alt: 'Camera sticker' },
+        logo: { src: 'stickers/sticker-3-camera.png', alt: 'Camera sticker' },
         points: [
           'New York City — events photographer across the city',
           'Magazine cover — shot the cover of NYU Stern’s Social Impact Magazine, and served as its photographer',
@@ -294,7 +294,7 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
       {
         place: 'Education',
         role: 'Business first, then medicine',
-        logo: { src: 'stickers/cap.png', alt: 'Graduation cap sticker' },
+        logo: { src: 'stickers/sticker-4-cap.png', alt: 'Graduation cap sticker' },
         groups: [
           {
             heading: 'NYU Stern School of Business',
@@ -319,7 +319,7 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
       {
         place: 'Data & Consulting',
         role: 'The numbers thread',
-        logo: { src: 'stickers/chart.png', alt: 'Chart sticker' },
+        logo: { src: 'stickers/sticker-5-chart.png', alt: 'Chart sticker' },
         points: [
           'Willis Towers Watson — Healthcare Consulting Analyst in New York',
           '$30M+ — healthcare budgets managed for Fortune 500 clients',
@@ -330,7 +330,7 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
       {
         place: 'Research & Publications',
         role: 'Published in sports physiology & rehab',
-        logo: { src: 'stickers/book.png', alt: 'Book sticker' },
+        logo: { src: 'stickers/sticker-6-book.png', alt: 'Book sticker' },
         groups: [
           {
             heading: 'Peer-Reviewed Papers',
@@ -369,7 +369,7 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
       {
         place: 'Advocacy & Policy',
         role: 'Student leader & health policy voice',
-        logo: { src: 'stickers/megaphone.png', alt: 'Megaphone sticker' },
+        logo: { src: 'stickers/sticker-7-megaphone.png', alt: 'Megaphone sticker' },
         groups: [
           {
             heading: 'Leadership',
@@ -396,7 +396,7 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
       {
         place: 'Physician',
         role: 'PM&R resident physician, PGY-2 · Miami',
-        logo: { src: 'stickers/stetho.png', alt: 'Stethoscope sticker' },
+        logo: { src: 'stickers/sticker-8-steth.png', alt: 'Stethoscope sticker' },
         points: [
           'PGY-2 — current PM&R resident physician in Miami',
           'Focus — neurorehabilitation, spinal cord injury, gait and recovery, pain medicine, sports medicine',
@@ -412,7 +412,7 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
       {
         place: 'Author',
         role: 'Published cookbook author',
-        logo: { src: 'stickers/pint.png', alt: 'Frozen Pint sticker' },
+        logo: { src: 'stickers/sticker-9-pint.png', alt: 'Frozen Pint sticker' },
         points: [
           'Frozen Pint — a Ninja Creami cookbook, every pint under 500 calories',
           '2nd edition — paperback on Amazon (2026)',
@@ -432,7 +432,7 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
       {
         place: 'Runner & Ultrarunner',
         role: 'Ultramarathon finisher',
-        logo: { src: 'stickers/shoe.png', alt: 'Running shoe sticker' },
+        logo: { src: 'stickers/sticker-10-shoe.png', alt: 'Running shoe sticker' },
         stats: [
           { n: '54.17 mi', l: 'Last of the Felascans backyard ultra (2026)' },
           { n: 'Tied 2nd', l: '6-hour race (2026)' },
