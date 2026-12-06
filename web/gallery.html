@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jonny Byrne · The Gallery</title>
+    <meta
+      name="description"
+      content="A walk-through gallery of Jonny Byrne's photographs for sale: eight favorites from the road, every one available to license."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Mansalva&family=Cormorant+Upright:wght@400;500;600&family=Chiron+GoRound+TC:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="scene" aria-hidden="true"></div>
+
+    <div class="g-topbar">
+      <a class="g-back" href="./index.html">← About</a>
+      <span class="g-brand">JONNY BYRNE · THE GALLERY</span>
+    </div>
+    <div class="g-progress"><span id="g-progress-fill"></span></div>
+
+    <div class="g-intro" id="g-intro">
+      <div class="g-kicker">THE GALLERY</div>
+      <h1 class="g-title">Photographs I&rsquo;m selling</h1>
+      <p class="g-sub">
+        Eight favorites from the road, hung in one long room.<br />
+        Every photograph is available to license.
+      </p>
+      <div class="g-scrollhint">Scroll to walk<span class="g-chev"></span></div>
+    </div>
+
+    <div class="g-caption" id="g-caption">
+      <div class="g-cap-title" id="g-cap-title"></div>
+      <div class="g-cap-place" id="g-cap-place"></div>
+      <a class="g-cap-link" id="g-cap-link" href="#" target="_blank" rel="noreferrer">
+        See the full gallery →
+      </a>
+    </div>
+
+    <div class="g-loader" id="g-loader">Hanging the pictures…</div>
+    <div class="g-spacer"></div>
+
+    <script type="module" src="/src/gallery/main.ts"></script>
+  </body>
+</html>

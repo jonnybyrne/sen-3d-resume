@@ -6,4 +6,12 @@ export default defineConfig({
   base: './',
   plugins: [react()],
   server: { host: true, port: 5173 },
+  build: {
+    rollupOptions: {
+      input: {
+        main: 'index.html',
+        gallery: 'gallery.html',
+      },
+    },
+  },
 })

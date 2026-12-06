@@ -5,7 +5,6 @@ import * as THREE from 'three'
 import Scene from './scene/Scene'
 import NoiseOverlay from './ui/NoiseOverlay'
 import Resume from './ui/Resume'
-import PhotoGallery from './ui/PhotoGallery'
 import LoadingScreen from './ui/LoadingScreen'
 import { useStore } from './store'
 
@@ -166,8 +165,6 @@ export default function App() {
       <main className="content">
         <Hero lang={lang} cueOpacity={cueOpacity} />
         <Resume lang={lang} />
-        {/* 步行画廊：DOM 驱动的照片墙（不占 glb 帧），在履历与结尾之间 */}
-        <PhotoGallery />
         {/* 结尾段：相机拉远 + 收尾卡（Scene 以 .wk-gallery 元素驱动尾段帧） */}
         <section className="wk-gallery finale">
           <div className="finale-card">
@@ -187,6 +184,7 @@ export default function App() {
               <a href="https://jonnybyrne.com" target="_blank" rel="noreferrer">
                 Photography
               </a>
+              <a href="gallery.html">Walk the Gallery</a>
             </div>
           </div>
         </section>
