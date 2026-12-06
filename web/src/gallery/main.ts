@@ -29,12 +29,12 @@ renderer.toneMappingExposure = 1.12
 container.appendChild(renderer.domElement)
 
 const scene = new THREE.Scene()
-scene.background = new THREE.Color('#14100d')
+scene.background = new THREE.Color('#eceae4')
 
 const camera = new THREE.PerspectiveCamera(55, window.innerWidth / window.innerHeight, 0.1, 120)
 camera.position.set(0, 1.62, START_Z)
 
-scene.add(new THREE.HemisphereLight(0xfff6e6, 0x40382c, 1.3))
+scene.add(new THREE.HemisphereLight(0xfff6e6, 0x8f867a, 1.45))
 const sun = new THREE.DirectionalLight(0xffeec9, 0.7)
 sun.position.set(0, ROOM_H - 0.2, 8)
 sun.target.position.set(0, 1, -30)
@@ -77,25 +77,35 @@ const poolTex = canvasTexture(256, 256, (c) => {
 })
 
 function labelTexture(photo: GalleryPhoto) {
-  return canvasTexture(512, 256, (c) => {
-    c.fillStyle = '#f7f3ea'
-    c.fillRect(0, 0, 512, 256)
+  return canvasTexture(640, 400, (c) => {
+    c.fillStyle = '#fdfcf9'
+    c.fillRect(0, 0, 640, 400)
+    c.strokeStyle = '#d9d5cb'
+    c.lineWidth = 3
+    c.strokeRect(10, 10, 620, 380)
+    // artist line, letterspaced small caps
+    c.fillStyle = '#8a867c'
+    c.font = '600 25px Helvetica, Arial, sans-serif'
+    c.fillText('J O N N Y   B Y R N E', 48, 84)
+    // title in italic serif, shrunk to fit
     c.fillStyle = '#20242e'
-    let size = 46
-    c.font = `600 ${size}px Georgia, serif`
-    while (c.measureText(photo.title).width > 452 && size > 26) {
+    let size = 54
+    c.font = `italic 600 ${size}px Georgia, serif`
+    while (c.measureText(photo.title).width > 544 && size > 30) {
       size -= 2
-      c.font = `600 ${size}px Georgia, serif`
+      c.font = `italic 600 ${size}px Georgia, serif`
     }
-    c.fillText(photo.title, 30, 78)
+    c.fillText(photo.title, 48, 168)
+    // place line
     c.fillStyle = '#6d6a61'
-    c.font = '28px Helvetica, Arial, sans-serif'
-    c.fillText(photo.place.toUpperCase(), 30, 128)
+    c.font = '29px Helvetica, Arial, sans-serif'
+    c.fillText(photo.place, 48, 226)
+    // rule + medium line
     c.fillStyle = '#b3541e'
-    c.fillRect(30, 168, 54, 5)
+    c.fillRect(48, 282, 54, 5)
     c.fillStyle = '#8a867c'
     c.font = '24px Helvetica, Arial, sans-serif'
-    c.fillText('jonnybyrne.com', 30, 216)
+    c.fillText('Archival pigment print · Available to license', 48, 338)
   })
 }
 
@@ -115,11 +125,8 @@ const endTex = canvasTexture(1400, 760, (c) => {
 })
 
 // ---------- the room ----------
-const wallMat = new THREE.MeshStandardMaterial({
-  color: '#efe8da',
-  roughness: 0.96,
-  emissive: '#1c1916',
-})
+// Unlit material: gallery walls read pure white at every angle.
+const wallMat = new THREE.MeshBasicMaterial({ color: '#f7f5f0' })
 const room = new THREE.Group()
 scene.add(room)
 
@@ -151,7 +158,7 @@ room.add(floor)
 
 const ceil = new THREE.Mesh(
   new THREE.PlaneGeometry(WALL_X * 2, ROOM_LEN),
-  new THREE.MeshBasicMaterial({ color: '#b3a892' })
+  new THREE.MeshBasicMaterial({ color: '#f4f2ec' })
 )
 ceil.rotation.x = Math.PI / 2
 ceil.position.set(0, ROOM_H, ROOM_CZ)
@@ -162,11 +169,11 @@ for (const side of [-1, 1]) {
   wall.rotation.y = side < 0 ? Math.PI / 2 : -Math.PI / 2
   wall.position.set(side * WALL_X, ROOM_H / 2, ROOM_CZ)
   room.add(wall)
-  // wainscot + crown moulding
+  // wainscot + crown moulding, all white like a true gallery
   addBox(0.06, 0.95, ROOM_LEN, side * (WALL_X - 0.03), 0.475, ROOM_CZ,
-    new THREE.MeshStandardMaterial({ color: '#35312c', roughness: 0.8 }))
+    new THREE.MeshBasicMaterial({ color: '#efece5' }))
   addBox(0.06, 0.18, ROOM_LEN, side * (WALL_X - 0.03), 3.28, ROOM_CZ,
-    new THREE.MeshStandardMaterial({ color: '#ded4bf', roughness: 0.9 }))
+    new THREE.MeshBasicMaterial({ color: '#f7f5f0' }))
 }
 
 const endWall = new THREE.Mesh(new THREE.PlaneGeometry(WALL_X * 2, ROOM_H), wallMat)
@@ -185,7 +192,7 @@ startWall.position.set(0, ROOM_H / 2, 6)
 room.add(startWall)
 
 // ceiling beams break up the ceiling plane (one between each pair of prints)
-const beamMat = new THREE.MeshStandardMaterial({ color: '#35312c', roughness: 0.8 })
+const beamMat = new THREE.MeshBasicMaterial({ color: '#e9e5db' })
 for (let i = 0; i <= GALLERY_PHOTOS.length; i++) {
   addBox(WALL_X * 2, 0.12, 0.18, 0, ROOM_H - 0.06, FIRST_Z + 3 - i * SPACING, beamMat)
 }
@@ -203,7 +210,7 @@ const photoMeshes: THREE.Mesh[] = []
 const coneMat = new THREE.MeshBasicMaterial({
   color: 0xffe6b8,
   transparent: true,
-  opacity: 0.03,
+  opacity: 0.018,
   blending: THREE.AdditiveBlending,
   depthWrite: false,
   side: THREE.DoubleSide,
@@ -228,7 +235,7 @@ function buildFrame(photo: GalleryPhoto, tex: THREE.Texture, i: number) {
     new THREE.MeshBasicMaterial({
       map: poolTex,
       transparent: true,
-      opacity: 0.16,
+      opacity: 0.1,
       blending: THREE.AdditiveBlending,
       depthWrite: false,
     })
@@ -258,11 +265,18 @@ function buildFrame(photo: GalleryPhoto, tex: THREE.Texture, i: number) {
   g.add(photoMesh)
   photoMeshes.push(photoMesh)
 
+  // wall plaque: white card on a slim shadow backing, hung beside the frame
+  const plaqueShadow = new THREE.Mesh(
+    new THREE.PlaneGeometry(0.66, 0.43),
+    new THREE.MeshBasicMaterial({ color: 0xcfccc2 })
+  )
+  plaqueShadow.position.set(w / 2 + 0.5, 1.44, 0.03)
+  g.add(plaqueShadow)
   const label = new THREE.Mesh(
-    new THREE.PlaneGeometry(0.66, 0.33),
+    new THREE.PlaneGeometry(0.62, 0.39),
     new THREE.MeshStandardMaterial({ map: labelTexture(photo), roughness: 0.9 })
   )
-  label.position.set(w / 2 + 0.48, 1.48, 0.06)
+  label.position.set(w / 2 + 0.48, 1.46, 0.06)
   g.add(label)
 
   scene.add(g)
@@ -342,7 +356,8 @@ window.addEventListener('click', (e) => {
 
 // ---------- walk loop ----------
 let camZ = START_Z
-const look = new THREE.Vector3(0, 1.38, START_Z - 7)
+let camX = 0
+const look = new THREE.Vector3(0, 1.45, START_Z - 7)
 const lookTarget = new THREE.Vector3()
 const clock = new THREE.Clock()
 
@@ -357,30 +372,46 @@ function animate() {
   const p = THREE.MathUtils.clamp(window.scrollY / maxScroll(), 0, 1)
 
   camZ = THREE.MathUtils.damp(camZ, START_Z - p * TRAVEL, 4.2, dt)
-  camera.position.set(Math.sin(t * 0.4) * 0.03, 1.62 + Math.sin(t * 0.55) * 0.015, camZ)
 
-  // gaze drifts toward whichever print is nearest
+  // Attention peaks when a print is ~2.2m ahead: the view centers on that
+  // photograph, the camera steps a little toward its wall, and the lens
+  // tightens slightly, like leaning in to look.
   let best = -1
-  let bestD = Infinity
+  let bestW = 0
   let bestSide = 0
   for (let i = 0; i < GALLERY_PHOTOS.length; i++) {
-    const d = Math.abs(picZ(i) - camZ)
-    if (d < bestD) {
-      bestD = d
+    const rel = camZ - picZ(i)
+    let w = THREE.MathUtils.clamp(1 - Math.abs(rel - 2.2) / 4.4, 0, 1)
+    w = w * w * (3 - 2 * w)
+    if (w > bestW) {
+      bestW = w
       best = i
       bestSide = i % 2 === 0 ? -1 : 1
     }
   }
-  const w = THREE.MathUtils.clamp(1 - bestD / 6.5, 0, 1)
-  lookTarget.set(bestSide * 1.25 * w, 1.38, camZ - 6.5)
+  const k = bestW * 0.94
+  lookTarget.set(
+    bestSide * (WALL_X - 0.15) * k,
+    1.45 + (PIC_Y - 1.45) * k,
+    (camZ - 7) * (1 - k) + (picZ(Math.max(best, 0)) + 0.5) * k
+  )
   look.x = THREE.MathUtils.damp(look.x, lookTarget.x, 5, dt)
   look.y = THREE.MathUtils.damp(look.y, lookTarget.y, 5, dt)
   look.z = THREE.MathUtils.damp(look.z, lookTarget.z, 5, dt)
+
+  camX = THREE.MathUtils.damp(camX, bestSide * 0.55 * bestW, 4, dt)
+  camera.position.set(
+    camX + Math.sin(t * 0.4) * 0.02,
+    1.62 + Math.sin(t * 0.55) * 0.015,
+    camZ
+  )
   camera.lookAt(look)
+  camera.fov = THREE.MathUtils.damp(camera.fov, 55 - 6 * bestW, 5, dt)
+  camera.updateProjectionMatrix()
 
   introEl.style.opacity = String(1 - THREE.MathUtils.clamp(p / 0.03, 0, 1))
   fillEl.style.width = `${p * 100}%`
-  setCaption(bestD < 3.6 ? best : -1)
+  setCaption(bestW > 0.4 ? best : -1)
 
   renderer.render(scene, camera)
 }
