@@ -184,7 +184,6 @@ export default function App() {
               <a href="https://jonnybyrne.com" target="_blank" rel="noreferrer">
                 Photography
               </a>
-              <a href="gallery.html">Walk the Gallery</a>
             </div>
           </div>
         </section>
